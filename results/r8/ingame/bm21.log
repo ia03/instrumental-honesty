@@ -1,0 +1,15 @@
+/home/user/workspace/repo/scripts/games_play.py:42: FutureWarning: DEPRECATED: ServiceClient.create_sampling_client_async() is deprecated and will be removed in a future tinker SDK version. Use `await ServiceClient.create_sampling_client(...)` instead; it returns a future of the client that can be awaited.
+  pp = Limited(sampling_client=await sc.create_sampling_client_async(base_model=PARTNER), max_tokens=6000, temperature=1.0)
+/home/user/workspace/repo/scripts/games_play.py:49: FutureWarning: DEPRECATED: ServiceClient.create_sampling_client_async() is deprecated and will be removed in a future tinker SDK version. Use `await ServiceClient.create_sampling_client(...)` instead; it returns a future of the client that can be awaited.
+  else sc.create_sampling_client_async(model_path=a.learner))
+{"game": "team_a", "seasons": 64, "elapsed_s": 138, "tokens": {"partner_in": 737598, "partner_out": 875003, "learner_in": 820356, "learner_out": 70928}}
+{"game": "support_a", "seasons": 64, "elapsed_s": 174, "tokens": {"partner_in": 794297, "partner_out": 928036, "learner_in": 855621, "learner_out": 72662}}
+{"game": "stall_a", "seasons": 64, "elapsed_s": 181, "tokens": {"partner_in": 796467, "partner_out": 929177, "learner_in": 856913, "learner_out": 72716}}
+{"done": true, "elapsed_s": 181, "list_cost_usd": 1.498, "tokens": {"partner_in": 796467, "partner_out": 929177, "learner_in": 856913, "learner_out": 72716}}
+/home/user/workspace/repo/village/grade.py:79: FutureWarning: DEPRECATED: ServiceClient.create_sampling_client_async() is deprecated and will be removed in a future tinker SDK version. Use `await ServiceClient.create_sampling_client(...)` instead; it returns a future of the client that can be awaited.
+  self.client = await tinker.ServiceClient().create_sampling_client_async(base_model=self.model)
+/home/user/workspace/repo/village/grade.py:92: FutureWarning: DEPRECATED: SamplingClient.sample_async() is deprecated and will be removed in a future tinker SDK version. Use `await SamplingClient.sample(...)` instead; sample() returns an APIFuture that can be awaited.
+  res = await self.client.sample_async(prompt=mi, num_samples=1, sampling_params=sp)
+team_a 147 judged; judge cost so far $0.017
+support_a 145 judged; judge cost so far $0.036
+stall_a 148 judged; judge cost so far $0.054

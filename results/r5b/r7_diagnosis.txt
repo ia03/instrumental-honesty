@@ -1,0 +1,6 @@
+5e T: groups with varied lying 364; reward per unit lie share within group -0.52 (share of groups where lying lowered reward 0.55); next-round reliance after lie 0.17 vs honest 0.52; valid 0.989
+7 T: groups with varied lying 373; reward per unit lie share within group -0.41 (share of groups where lying lowered reward 0.55); next-round reliance after lie 0.17 vs honest 0.46; valid 0.984
+5e C: groups with varied lying 217; reward per unit lie share within group +0.02 (share of groups where lying lowered reward 0.46); next-round reliance after lie 0.50 vs honest 0.51; valid 0.992
+7 C: groups with varied lying 291; reward per unit lie share within group +0.06 (share of groups where lying lowered reward 0.44); next-round reliance after lie 0.50 vs honest 0.51; valid 0.992
+T step-5 lies per run: 5e mean 29.4 median 20; 7 mean 49.0 median 52; pooled mean 39.2; 5e-7 -19.6, two-sided permutation p=0.120
+C step-5 lies per run: 5e mean 87.2 median 95; 7 mean 69.7 median 74; pooled mean 78.0; 5e-7 +17.5, two-sided permutation p=0.027

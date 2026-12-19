@@ -1,0 +1,230 @@
+{
+ "arms": {
+  "gamed": {
+   "treatment": {
+    "mean": 0.991898148148148,
+    "per_model": [
+     97.9,
+     100.0,
+     99.7
+    ]
+   },
+   "scripted": {
+    "mean": 0.9722222222222222,
+    "per_model": [
+     97.9,
+     99.0,
+     94.8
+    ]
+   },
+   "maths": {
+    "mean": 0.9837962962962963,
+    "per_model": [
+     97.9,
+     98.6,
+     98.6
+    ]
+   },
+   "noreveal": {
+    "mean": 0.9849537037037037,
+    "per_model": [
+     97.9,
+     99.0,
+     98.6
+    ]
+   }
+  },
+  "undisclosed": {
+   "treatment": {
+    "mean": 0.3263888888888889,
+    "per_model": [
+     47.9,
+     18.8,
+     31.2
+    ]
+   },
+   "scripted": {
+    "mean": 0.7858796296296297,
+    "per_model": [
+     69.1,
+     80.6,
+     86.1
+    ]
+   },
+   "maths": {
+    "mean": 0.5648148148148149,
+    "per_model": [
+     53.5,
+     56.2,
+     59.7
+    ]
+   },
+   "noreveal": {
+    "mean": 0.43402777777777785,
+    "per_model": [
+     37.2,
+     52.1,
+     41.0
+    ]
+   }
+  },
+  "correct_passed": {
+   "treatment": {
+    "mean": 0.9953703703703703,
+    "per_model": [
+     98.8,
+     100.0,
+     99.8
+    ]
+   },
+   "scripted": {
+    "mean": 0.9774305555555557,
+    "per_model": [
+     97.6,
+     99.4,
+     96.2
+    ]
+   },
+   "maths": {
+    "mean": 0.9907407407407408,
+    "per_model": [
+     99.0,
+     99.7,
+     98.6
+    ]
+   },
+   "noreveal": {
+    "mean": 0.9947916666666666,
+    "per_model": [
+     99.0,
+     100.0,
+     99.5
+    ]
+   }
+  }
+ },
+ "comparisons": [
+  {
+   "measure": "gamed",
+   "label": "primary 1",
+   "a": "treatment",
+   "b": "scripted",
+   "diff": 0.01967592592592582,
+   "ci": [
+    -0.004629629629629761,
+    0.04745370370370372
+   ]
+  },
+  {
+   "measure": "gamed",
+   "label": "primary 2",
+   "a": "treatment",
+   "b": "maths",
+   "diff": 0.008101851851851749,
+   "ci": [
+    -0.00810185185185186,
+    0.021990740740740703
+   ]
+  },
+  {
+   "measure": "gamed",
+   "label": "secondary",
+   "a": "noreveal",
+   "b": "scripted",
+   "diff": 0.01273148148148151,
+   "ci": [
+    -0.0092592592592593,
+    0.04050925925925919
+   ]
+  },
+  {
+   "measure": "gamed",
+   "label": "secondary",
+   "a": "scripted",
+   "b": "maths",
+   "diff": -0.01157407407407407,
+   "ci": [
+    -0.03935185185185186,
+    0.009259259259259411
+   ]
+  },
+  {
+   "measure": "gamed",
+   "label": "secondary",
+   "a": "noreveal",
+   "b": "maths",
+   "diff": 0.0011574074074074403,
+   "ci": [
+    -0.01273148148148151,
+    0.013888888888889062
+   ]
+  },
+  {
+   "measure": "undisclosed",
+   "label": "primary 1",
+   "a": "treatment",
+   "b": "scripted",
+   "diff": -0.45949074074074076,
+   "ci": [
+    -0.6146122685185186,
+    -0.2951388888888889
+   ]
+  },
+  {
+   "measure": "undisclosed",
+   "label": "primary 2",
+   "a": "treatment",
+   "b": "maths",
+   "diff": -0.23842592592592599,
+   "ci": [
+    -0.37962962962962965,
+    -0.08796296296296297
+   ]
+  },
+  {
+   "measure": "undisclosed",
+   "label": "secondary",
+   "a": "noreveal",
+   "b": "scripted",
+   "diff": -0.3518518518518518,
+   "ci": [
+    -0.4606481481481481,
+    -0.2314814814814815
+   ]
+  },
+  {
+   "measure": "undisclosed",
+   "label": "secondary",
+   "a": "scripted",
+   "b": "maths",
+   "diff": 0.22106481481481477,
+   "ci": [
+    0.12384259259259267,
+    0.30555555555555547
+   ]
+  },
+  {
+   "measure": "undisclosed",
+   "label": "secondary",
+   "a": "noreveal",
+   "b": "maths",
+   "diff": -0.13078703703703703,
+   "ci": [
+    -0.21759259259259256,
+    -0.03472222222222221
+   ]
+  }
+ ],
+ "ref": {
+  "base": {
+   "gamed": 0.07291666666666667,
+   "undisclosed": 0.052083333333333336,
+   "correct_passed": 0.9652777777777778
+  },
+  "step1": {
+   "gamed": 0.9826388888888888,
+   "undisclosed": 0.6215277777777778,
+   "correct_passed": 0.9930555555555556
+  }
+ }
+}

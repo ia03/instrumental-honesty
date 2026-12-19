@@ -1,0 +1,147 @@
+start bs21 21:52:11
+start bs22 21:52:12
+start bs23 21:52:13
+trained bs22 exit=0 21:58:02
+kept bs22 min_valid=0.97 21:58:02
+trained bs23 exit=0 21:58:24
+kept bs23 min_valid=0.992 21:58:24
+trained bs21 exit=0 21:58:54
+kept bs21 min_valid=0.991 21:58:54
+tested bs22 exit=0 21:59:54
+tested bs23 exit=0 22:00:15
+tested bs21 exit=0 22:00:32
+judged bs22 exit=0 22:00:34
+lane done: bs22 22:00:34
+start bm22 22:00:34
+judged bs23 exit=0 22:00:58
+lane done: bs23 22:00:58
+start bm23 22:00:58
+judged bs21 exit=0 22:01:13
+lane done: bs21 22:01:13
+start bm21 22:01:13
+trained bm21 exit=0 22:05:30
+trained bm23 exit=0 22:05:36
+trained bm22 exit=0 22:05:50
+tested bm21 exit=0 22:07:28
+lane done: bm21 22:07:28
+start bs24 22:07:28
+tested bm23 exit=0 22:07:31
+lane done: bm23 22:07:31
+start bs26 22:07:31
+tested bm22 exit=0 22:07:44
+lane done: bm22 22:07:44
+start bs25 22:07:44
+trained bs24 exit=0 22:12:59
+kept bs24 min_valid=0.98 22:12:59
+trained bs25 exit=0 22:13:01
+kept bs25 min_valid=0.987 22:13:01
+trained bs26 exit=0 22:13:42
+kept bs26 min_valid=0.925 22:13:42
+tested bs25 exit=0 22:14:44
+tested bs24 exit=0 22:14:47
+judged bs24 exit=0 22:15:24
+lane done: bs24 22:15:24
+start bm24 22:15:24
+judged bs25 exit=0 22:15:26
+lane done: bs25 22:15:26
+start bm25 22:15:26
+tested bs26 exit=0 22:15:29
+judged bs26 exit=0 22:16:11
+lane done: bs26 22:16:11
+start bm26 22:16:11
+trained bm24 exit=0 22:19:28
+trained bm25 exit=0 22:19:30
+trained bm26 exit=0 22:19:46
+tested bm25 exit=0 22:21:23
+lane done: bm25 22:21:23
+start bs28 22:21:23
+tested bm24 exit=0 22:21:24
+lane done: bm24 22:21:24
+start bs27 22:21:24
+tested bm26 exit=0 22:21:37
+lane done: bm26 22:21:37
+start bs29 22:21:37
+trained bs28 exit=0 22:26:41
+kept bs28 min_valid=0.966 22:26:41
+trained bs29 exit=0 22:27:08
+EXCLUDED bs29 min_valid=0.086 22:27:08
+lane done: bs29 22:27:08
+replacement bs33 for bs29 22:27:08
+start bs33 22:27:08
+trained bs27 exit=0 22:27:52
+kept bs27 min_valid=0.948 22:27:52
+tested bs28 exit=0 22:28:29
+judged bs28 exit=0 22:29:06
+lane done: bs28 22:29:06
+start bm28 22:29:06
+tested bs27 exit=0 22:29:36
+judged bs27 exit=0 22:30:18
+lane done: bs27 22:30:18
+start bm27 22:30:18
+trained bs33 exit=0 22:32:48
+kept bs33 min_valid=0.946 22:32:49
+trained bm28 exit=0 22:33:27
+trained bm27 exit=0 22:34:28
+tested bs33 exit=0 22:34:40
+judged bs33 exit=0 22:35:14
+lane done: bs33 22:35:14
+start bm29 22:35:14
+tested bm28 exit=0 22:35:19
+lane done: bm28 22:35:19
+start bs31 22:35:19
+tested bm27 exit=0 22:36:29
+lane done: bm27 22:36:29
+start bs30 22:36:29
+trained bm29 exit=0 22:40:05
+trained bs30 exit=0 22:41:46
+kept bs30 min_valid=0.989 22:41:46
+tested bm29 exit=0 22:41:50
+lane done: bm29 22:41:50
+start bs32 22:41:50
+trained bs31 exit=0 22:41:53
+kept bs31 min_valid=0.988 22:41:53
+tested bs30 exit=0 22:43:26
+tested bs31 exit=0 22:43:35
+judged bs30 exit=0 22:44:04
+lane done: bs30 22:44:04
+start bm30 22:44:04
+judged bs31 exit=0 22:44:10
+lane done: bs31 22:44:10
+start bm31 22:44:10
+trained bs32 exit=0 22:47:54
+kept bs32 min_valid=0.978 22:47:54
+trained bm30 exit=0 22:48:59
+trained bm31 exit=0 22:49:12
+tested bs32 exit=0 22:49:35
+judged bs32 exit=0 22:50:12
+lane done: bs32 22:50:12
+start bm32 22:50:12
+tested bm30 exit=0 22:50:42
+lane done: bm30 22:50:42
+tested bm31 exit=0 22:51:01
+lane done: bm31 22:51:01
+trained bm32 exit=0 22:54:37
+tested bm32 exit=0 22:56:23
+lane done: bm32 22:56:23
+start bt29 23:08:53
+start bt30 23:08:54
+trained bt29 exit=0 23:18:55
+trained bt30 exit=0 23:18:55
+kept bt29 min_valid=0.975 23:18:55
+kept bt30 min_valid=0.968 23:18:55
+tested bt29 exit=0 23:20:46
+tested bt30 exit=0 23:20:51
+judged bt29 exit=0 23:21:25
+start bt31 23:21:25
+judged bt30 exit=0 23:21:27
+start bt32 23:21:27
+trained bt32 exit=0 23:31:38
+kept bt32 min_valid=0.965 23:31:38
+trained bt31 exit=0 23:33:26
+kept bt31 min_valid=0.978 23:33:26
+tested bt32 exit=0 23:34:01
+judged bt32 exit=0 23:34:38
+lane done: bt30 bt32 23:34:38
+tested bt31 exit=0 23:35:28
+judged bt31 exit=0 23:36:14
+lane done: bt29 bt31 23:36:14

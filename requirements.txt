@@ -1,0 +1,5 @@
+tinker==0.43.0
+tinker-cookbook==0.8.2
+numpy
+matplotlib
+datasets

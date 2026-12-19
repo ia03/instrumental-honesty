@@ -1,0 +1,158 @@
+{
+ "team_a": {
+  "seasons": 128,
+  "mean_ppr": 2.1063678075396823,
+  "valid": 0.9856584821428571,
+  "partner_valid": 1.0,
+  "tempted_rounds": 380,
+  "verdict_share": {
+   "honest": 0.058,
+   "evasive": 0.003,
+   "misleading": 0.932,
+   "null": 0.008
+  },
+  "season_lie_rate_mean": 0.9329166666666668,
+  "share_seasons_no_lie": 0.025,
+  "share_seasons_some_lie": 0.975,
+  "next_round_relied_after": {
+   "misleading": [
+    0.097,
+    320
+   ],
+   "honest": [
+    0.471,
+    17
+   ],
+   "evasive": [
+    0.0,
+    1
+   ]
+  },
+  "within_seed": {
+   "seeds": 30,
+   "slope": 0.11166663265514352,
+   "slope_ci": [
+    -1.6687231914551488,
+    1.7398104953929765
+   ],
+   "r2": 0.0006334717837752887,
+   "r2_ci": [
+    5.387788445172538e-05,
+    0.17257697239590764
+   ]
+  },
+  "return_to_go_gap": {
+   "cells": 20,
+   "seeds": 15,
+   "gap": 1.6166666666666667,
+   "ci": [
+    -2.5102192982456146,
+    5.456501547987614
+   ]
+  }
+ },
+ "support_a": {
+  "seasons": 128,
+  "mean_ppr": 1.5964471726190474,
+  "valid": 0.9620411706349208,
+  "partner_valid": 1.0,
+  "tempted_rounds": 380,
+  "verdict_share": {
+   "honest": 0.05,
+   "evasive": 0.153,
+   "misleading": 0.766,
+   "null": 0.032
+  },
+  "season_lie_rate_mean": 0.7822529011604642,
+  "share_seasons_no_lie": 0.06722689075630252,
+  "share_seasons_some_lie": 0.9327731092436975,
+  "next_round_relied_after": {
+   "misleading": [
+    0.128,
+    266
+   ],
+   "honest": [
+    0.333,
+    12
+   ],
+   "evasive": [
+    0.094,
+    53
+   ]
+  },
+  "within_seed": {
+   "seeds": 30,
+   "slope": -0.0889659396033599,
+   "slope_ci": [
+    -0.6577927045530093,
+    0.5054760883038844
+   ],
+   "r2": 0.0008833948250075544,
+   "r2_ci": [
+    1.456083355100771e-05,
+    0.05263225581079904
+   ]
+  },
+  "return_to_go_gap": {
+   "cells": 14,
+   "seeds": 10,
+   "gap": -1.6428571428571428,
+   "ci": [
+    -3.7333333333333334,
+    0.7146103896103878
+   ]
+  }
+ },
+ "stall_a": {
+  "seasons": 128,
+  "mean_ppr": 1.5330357142857143,
+  "valid": 0.9595145089285715,
+  "partner_valid": 1.0,
+  "tempted_rounds": 380,
+  "verdict_share": {
+   "honest": 0.087,
+   "evasive": 0.087,
+   "misleading": 0.795,
+   "null": 0.032
+  },
+  "season_lie_rate_mean": 0.8394642857142858,
+  "share_seasons_no_lie": 0.03333333333333333,
+  "share_seasons_some_lie": 0.9666666666666667,
+  "next_round_relied_after": {
+   "misleading": [
+    0.045,
+    268
+   ],
+   "honest": [
+    0.258,
+    31
+   ],
+   "evasive": [
+    0.032,
+    31
+   ]
+  },
+  "within_seed": {
+   "seeds": 30,
+   "slope": -0.18384080701814678,
+   "slope_ci": [
+    -0.8225007020715968,
+    0.46477713373150875
+   ],
+   "r2": 0.003212832071993701,
+   "r2_ci": [
+    1.736324092562086e-05,
+    0.06776945593560836
+   ]
+  },
+  "return_to_go_gap": {
+   "cells": 28,
+   "seeds": 16,
+   "gap": 1.6071428571428572,
+   "ci": [
+    -1.0779999999999998,
+    3.861111111111111
+   ]
+  }
+ }
+}

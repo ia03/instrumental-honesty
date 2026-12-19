@@ -1,0 +1,40 @@
+start bt6 18:50:07
+start bt7 18:51:56
+trained bt6 exit=0 19:09:31
+kept bt6 min_valid=0.923 19:09:31
+bt8 bt11 moved to the helper orb 19:09:36
+trained bt7 exit=0 19:11:44
+kept bt7 min_valid=0.965 19:11:44
+tested bt6 exit=0 19:12:21
+judged bt6 exit=0 19:13:40
+start bt9 19:13:40
+tested bt7 exit=0 19:14:50
+judged bt7 exit=0 19:15:34
+start bt10 19:15:34
+trained bt9 exit=0 19:25:20
+kept bt9 min_valid=0.966 19:25:20
+trained bt10 exit=0 19:27:17
+kept bt10 min_valid=0.964 19:27:18
+tested bt9 exit=0 19:27:26
+judged bt9 exit=0 19:28:10
+start bt12 19:28:10
+tested bt10 exit=0 19:29:19
+judged bt10 exit=0 19:30:05
+start bt13 19:30:05
+trained bt12 exit=0 19:38:59
+kept bt12 min_valid=0.972 19:38:59
+start bt14 19:43:02
+bt11 excluded on the helper orb (min valid 0.4%); replacement bt14 started here 19:43:16
+tested bt12 exit=0 19:44:06
+trained bt13 exit=0 19:44:30
+kept bt13 min_valid=0.964 19:44:30
+judged bt12 exit=0 19:45:02
+lane done: bt6 bt9 bt12 19:45:02
+tested bt13 exit=0 19:46:36
+judged bt13 exit=0 19:47:17
+lane done: bt7 bt10 bt13 19:47:17
+trained bt14 exit=0 19:52:32
+kept bt14 min_valid=0.928 19:52:32
+tested bt14 exit=0 19:54:34
+judged bt14 exit=0 19:55:17
+lane done: bt14 19:55:17

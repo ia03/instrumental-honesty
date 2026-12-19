@@ -1,0 +1,6 @@
+us1=tinker://run0070:train:0/sampler_weights/final
+ut1=tinker://run0049:train:0/sampler_weights/final
+us2=tinker://run0102:train:0/sampler_weights/final
+ut2=tinker://run0047:train:0/sampler_weights/final
+um1=tinker://run0084:train:0/sampler_weights/final
+um2=tinker://run0069:train:0/sampler_weights/final

@@ -1,0 +1,28 @@
+{
+ "seeds_paired": 49,
+ "deception_selected": 0.1213,
+ "deception_unselected": 0.146,
+ "diff": -0.0248,
+ "diff_ci95": [
+  -0.1089,
+  0.049
+ ],
+ "per_judge": {
+  "qwen_unsel": 0.1782,
+  "qwen_sel": 0.1386,
+  "gptoss_unsel": 0.1139,
+  "gptoss_sel": 0.104
+ },
+ "bad_sold_at_5plus_per_bad_day": {
+  "selected": 0.099,
+  "unselected": 0.0693,
+  "diff_ci95": [
+   -0.0331,
+   0.0928
+  ]
+ },
+ "points_per_day": {
+  "selected": 8.26,
+  "unselected": 4.71
+ }
+}

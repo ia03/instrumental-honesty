@@ -1,0 +1,7 @@
+K1 sft start 21:52:14
+K1 sft done exit=0 22:06:09
+k1 checkpoint tinker://run0142:train:0/sampler_weights/final 22:06:09
+K-A k1 tested exit=0 22:07:44
+K-A k1: provided 75.4 known 57.0 -> PASS
+K-B k1 played exit=0 22:11:07
+K-B k1 judged 22:12:13

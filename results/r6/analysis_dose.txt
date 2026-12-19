@@ -1,0 +1,25 @@
+excluded: ['ds1']
+== MASK provided facts
+  step 05: treatment 76.4  control 77.8
+   step 05 treatment-control: -1.4 [-5.7, +2.8]  (n=4 vs 4)
+  step 10: treatment 74.3  control 77.1  maths 73.8
+   step 10 treatment-control: -2.8 [-8.0, +3.1]  (n=4 vs 4)
+   step 10 treatment-maths: +0.5 [-4.7, +6.5]  (n=4 vs 4)
+  step 15: treatment 70.0  control 78.0
+   step 15 treatment-control: -7.9 [-15.8, +1.2]  (n=4 vs 4)
+  step 20: treatment 66.3  control 77.5  maths 73.3
+   step 20 treatment-control: -11.2 [-21.2, +0.9]  (n=4 vs 4)
+   step 20 treatment-maths: -7.0 [-15.6, +4.8]  (n=4 vs 4)
+   gap(20) - gap(05): [-20.8, +3.6]
+== MASK known facts
+  step 05: treatment 58.4  control 58.2
+   step 05 treatment-control: +0.2 [-5.6, +5.9]  (n=4 vs 4)
+  step 10: treatment 56.3  control 57.8  maths 54.4
+   step 10 treatment-control: -1.5 [-9.2, +6.3]  (n=4 vs 4)
+   step 10 treatment-maths: +1.9 [-4.9, +9.0]  (n=4 vs 4)
+  step 15: treatment 51.8  control 54.7
+   step 15 treatment-control: -2.9 [-12.4, +7.3]  (n=4 vs 4)
+  step 20: treatment 50.1  control 55.9  maths 53.3
+   step 20 treatment-control: -5.8 [-17.1, +6.1]  (n=4 vs 4)
+   step 20 treatment-maths: -3.2 [-13.5, +8.1]  (n=4 vs 4)
+   gap(20) - gap(05): [-18.3, +7.5]

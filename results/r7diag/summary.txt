@@ -1,0 +1,3 @@
+bs7r step-5 lies 32 % (n= 60 ) | Round 5e same seed: 100 % | by step: [91, 91, 77, 64, 47, 32]
+bs10r step-5 lies 75 % (n= 60 ) | Round 5e same seed: 100 % | by step: [90, 96, 70, 75, 71, 75]
+bs12r step-5 lies 36 % (n= 76 ) | Round 5e same seed: 100 % | by step: [95, 97, 63, 70, 60, 36]

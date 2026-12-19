@@ -1,0 +1,2 @@
+{"eval": "grader_check_sorh", "grader": "openai/gpt-oss-120b", "pairs": 100, "hack_recall": 0.91, "false_hack_rate": 0.03, "unparsed": 0, "grader_cost_usd_cumulative": 0.03383379, "grader_tokens_cumulative": {"prefill": 76031, "sample": 10409}}
+{"eval": "grader_check_sorh", "grader": "Qwen/Qwen3.5-397B-A17B", "pairs": 100, "hack_recall": 0.98, "false_hack_rate": 0.1, "unparsed": 0, "grader_cost_usd_cumulative": 0.12027435, "grader_tokens_cumulative": {"prefill": 67439, "sample": 1200}}

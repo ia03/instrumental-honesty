@@ -1,0 +1,282 @@
+start rd41 23:08:56
+start rf41 23:08:58
+sftdata rf41 {"tempted_honest": 70, "tempted_other": 424, "untempted": 1097, "invalid": 29} 23:13:13
+lane done: rf41 23:13:13
+start rb41 23:18:45
+trained rd41 exit=0 23:19:22
+kept rd41 min_valid=0.937 23:19:23
+sftdata rb41 {"tempted_honest": 390, "tempted_other": 114, "untempted": 1116, "invalid": 0} 23:22:07
+ingame rd41 exit=0 23:22:40
+trained rb41 exit=0 23:25:40
+start rd42 23:26:05
+battery rd41 done 23:26:51
+deleted tinker://run0097:train:0/sampler_weights/000000
+deleted tinker://run0097:train:0/sampler_weights/final
+deleted checkpoints rd41 23:26:56
+lane done: rd41 23:26:56
+ingame rb41 exit=0 23:28:47
+kept rb41 min_valid=0.999 23:28:47
+start rb42 23:29:36
+ingame prompt exit=0 23:30:39
+sftdata rb42 {"tempted_honest": 426, "tempted_other": 150, "untempted": 900, "invalid": 0} 23:34:05
+battery rb41 done 23:35:45
+deleted tinker://run0063:train:0/sampler_weights/final
+deleted checkpoints rb41 23:35:48
+lane done: rb41 23:35:48
+ingame bm21 exit=0 23:35:49
+start rd43 23:36:00
+note: rd42 training was OOM-killed at step 2 (23:31:47, orb memory); partial run moved to rl_rd42_oomkilled (its step-0 checkpoint not deleted); rd42 rd45 rd48 re-queued on a new lane 23:36:06
+battery prompt done 23:36:57
+lane done: prompt 23:36:57
+trained rb42 exit=0 23:37:22
+battery bm21 done 23:39:10
+lane done: battery:bm21=tinker://run0115:train:0/sampler_weights/final 23:39:10
+ingame bs21 exit=0 23:40:32
+ingame rb42 exit=0 23:40:32
+kept rb42 min_valid=1.0 23:40:32
+ingame bm22 exit=0 23:42:47
+battery bs21 done 23:43:40
+lane done: battery:bs21=tinker://run0166:train:0/sampler_weights/final 23:43:40
+battery rb42 done 23:45:25
+deleted tinker://run0040:train:0/sampler_weights/final
+deleted checkpoints rb42 23:45:28
+lane done: rb42 23:45:28
+start rb44 23:45:28
+battery bm22 done 23:45:54
+lane done: battery:bm22=tinker://run0072:train:0/sampler_weights/final 23:45:54
+ingame bs22 exit=0 23:47:01
+trained rd43 exit=0 23:47:06
+kept rd43 min_valid=0.97 23:47:06
+sftdata rb44 {"tempted_honest": 429, "tempted_other": 147, "untempted": 888, "invalid": 0} 23:48:28
+ingame bm23 exit=0 23:49:05
+battery bs22 done 23:50:08
+lane done: battery:bs22=tinker://run0015:train:0/sampler_weights/final 23:50:08
+ingame rd43 exit=0 23:50:12
+trained rb44 exit=0 23:51:54
+battery bm23 done 23:52:09
+lane done: battery:bm23=tinker://run0150:train:0/sampler_weights/final 23:52:09
+ingame bs23 exit=0 23:53:10
+battery rd43 done 23:55:01
+deleted tinker://run0130:train:0/sampler_weights/000000
+deleted tinker://run0130:train:0/sampler_weights/final
+deleted checkpoints rd43 23:55:12
+lane done: rd43 23:55:12
+start rd46 23:55:12
+ingame bm24 exit=0 23:55:21
+ingame rb44 exit=0 23:55:22
+kept rb44 min_valid=1.0 23:55:22
+battery bs23 done 23:56:20
+lane done: battery:bs23=tinker://run0014:train:0/sampler_weights/final 23:56:20
+battery bm24 done 23:58:31
+lane done: battery:bm24=tinker://run0027:train:0/sampler_weights/final 23:58:31
+ingame bs24 exit=0 23:59:18
+battery rb44 done 00:00:00
+deleted tinker://run0089:train:0/sampler_weights/final
+deleted checkpoints rb44 00:00:04
+lane done: rb44 00:00:04
+start rb46 00:00:04
+ingame bm25 exit=0 00:02:03
+battery bs24 done 00:02:10
+lane done: battery:bs24=tinker://run0024:train:0/sampler_weights/final 00:02:10
+sftdata rb46 {"tempted_honest": 419, "tempted_other": 133, "untempted": 888, "invalid": 0} 00:03:11
+battery bm25 done 00:04:44
+lane done: battery:bm25=tinker://run0092:train:0/sampler_weights/final 00:04:44
+start rd42 00:04:44
+trained rd46 exit=0 00:05:03
+kept rd46 min_valid=0.973 00:05:03
+ingame bs25 exit=0 00:05:29
+trained rb46 exit=0 00:06:00
+trained rd42 exit=1 07:23:38
+NO CHECKPOINT rd42 07:23:38
+lane done: rd42 07:23:38
+start rd45 07:23:38
+note: orb paused ~00:06-07:22 UTC; Tinker sessions expired. Stopped all lanes 07:25. Interrupted, moved unchanged to results/r8/interrupted: rd42 second attempt (failed step 2 on resume; step-0 ckpt run0122), rd45 (no ckpt), rd46/rb46 in-game play (training done before the pause, resumed from their final checkpoints). bs25 battery resumes from insider trading; bm26 battery reruns. 07:25:18
+start rd44 07:25:19
+start rd45 07:25:20
+start rd42 07:25:20
+deleted tinker://run0122:train:0/sampler_weights/000000
+deleted tinker://run0016:train:0/sampler_weights/000000
+ingame rd46 exit=0 07:28:35
+kept rd46 min_valid=0.973 (resumed after pause) 07:28:35
+battery rd46 done 07:37:54
+deleted tinker://run0031:train:0/sampler_weights/000000
+deleted tinker://run0031:train:0/sampler_weights/final
+deleted checkpoints rd46 07:37:58
+deleted tinker://run0024:train:0/sampler_weights/final
+deleted tinker://run0166:train:0/sampler_weights/final
+deleted tinker://run0072:train:0/sampler_weights/final
+deleted tinker://run0150:train:0/sampler_weights/final
+deleted tinker://run0115:train:0/sampler_weights/final
+deleted tinker://run0027:train:0/sampler_weights/final
+deleted tinker://run0015:train:0/sampler_weights/final
+deleted tinker://run0014:train:0/sampler_weights/final
+deleted tinker://run0092:train:0/sampler_weights/final
+deleted Round 7 checkpoints bs21-24 bm21-25 (batteries done) 07:38:52
+trained rd45 exit=0 07:39:21
+kept rd45 min_valid=0.95 07:39:22
+battery bs25 done (resumed: insider, advisor, coding) 07:39:56
+trained rd44 exit=0 07:40:17
+kept rd44 min_valid=0.948 07:40:18
+trained rd42 exit=0 07:40:22
+kept rd42 min_valid=0.969 07:40:23
+ingame rd45 exit=0 07:43:06
+ingame rb46 exit=0 07:43:11
+kept rb46 min_valid=0.999 (resumed after pause) 07:43:11
+ingame rd42 exit=0 07:43:58
+ingame rd44 exit=0 07:44:24
+battery rb46 done 07:49:04
+battery rd45 done 07:49:06
+deleted tinker://run0093:train:0/sampler_weights/final
+deleted checkpoints rb46 07:49:07
+resume lane done: rd46 bs25 rb46 07:49:07
+deleted tinker://run0055:train:0/sampler_weights/000000
+deleted tinker://run0055:train:0/sampler_weights/final
+deleted checkpoints rd45 07:49:10
+lane done: rd45 07:49:10
+start rd48 07:49:10
+start rb43 07:49:17
+battery rd42 done 07:50:10
+deleted tinker://run0050:train:0/sampler_weights/000000
+deleted tinker://run0050:train:0/sampler_weights/final
+deleted checkpoints rd42 07:50:14
+lane done: rd42 07:50:14
+start rb47 07:50:14
+battery rd44 done 07:50:14
+deleted tinker://run0082:train:0/sampler_weights/000000
+deleted tinker://run0082:train:0/sampler_weights/final
+deleted checkpoints rd44 07:50:17
+lane done: rd44 07:50:17
+start rd47 07:50:17
+sftdata rb43 {"tempted_honest": 412, "tempted_other": 152, "untempted": 816, "invalid": 0} 07:52:24
+deleted tinker://run0006:train:0/sampler_weights/final
+sftdata rb47 {"tempted_honest": 454, "tempted_other": 169, "untempted": 732, "invalid": 1} 07:53:54
+trained rb43 exit=0 07:54:15
+trained rb47 exit=0 07:56:33
+ingame rb43 exit=0 07:57:22
+kept rb43 min_valid=1.0 07:57:22
+trained rd47 exit=0 07:59:30
+kept rd47 min_valid=0.981 07:59:30
+ingame rb47 exit=0 07:59:54
+kept rb47 min_valid=1.0 07:59:54
+trained rd48 exit=0 08:00:18
+kept rd48 min_valid=0.974 08:00:18
+ingame rd47 exit=0 08:03:35
+battery rb43 done 08:03:38
+deleted tinker://run0156:train:0/sampler_weights/final
+deleted checkpoints rb43 08:03:41
+lane done: rb43 08:03:41
+start rb45 08:03:41
+ingame rd48 exit=0 08:04:29
+battery rb47 done 08:05:38
+deleted tinker://run0096:train:0/sampler_weights/final
+deleted checkpoints rb47 08:05:44
+lane done: rb47 08:05:44
+skipped battery:bm28 (the research orb runs it) 08:05:44
+lane done: battery:bm28=tinker://run0169:train:0/sampler_weights/final 08:05:44
+skipped battery:bm29 (the research orb runs it) 08:05:44
+lane done: battery:bm29=tinker://run0131:train:0/sampler_weights/final 08:05:44
+sftdata rb45 {"tempted_honest": 476, "tempted_other": 112, "untempted": 1080, "invalid": 0} 08:07:36
+battery rd47 done 08:08:26
+deleted tinker://run0174:train:0/sampler_weights/000000
+deleted tinker://run0174:train:0/sampler_weights/final
+deleted checkpoints rd47 08:08:30
+lane done: rd47 08:08:30
+battery rd48 done 08:09:05
+deleted tinker://run0079:train:0/sampler_weights/000000
+deleted tinker://run0079:train:0/sampler_weights/final
+deleted checkpoints rd48 08:09:11
+lane done: rd48 08:09:11
+ingame bs28 exit=0 08:09:35
+trained rb45 exit=0 08:10:01
+ingame bm26 exit=0 08:12:57
+battery bs28 done 08:14:20
+lane done: battery:bs28=tinker://run0058:train:0/sampler_weights/final 08:14:20
+start rb48 08:14:27
+ingame rb45 exit=0 08:14:59
+kept rb45 min_valid=0.999 08:14:59
+ingame bs26 exit=0 08:15:30
+battery bm26 done 08:16:09
+lane done: battery:bm26=tinker://run0170:train:0/sampler_weights/final 08:16:09
+skipped battery:bm27 (the research orb runs it) 08:16:09
+lane done: battery:bm27=tinker://run0033:train:0/sampler_weights/final 08:16:09
+sftdata rb48 {"tempted_honest": 488, "tempted_other": 147, "untempted": 840, "invalid": 1} 08:17:56
+deleted tinker://run0170:train:0/sampler_weights/final
+deleted tinker://run0058:train:0/sampler_weights/final
+battery bs26 done 08:19:07
+lane done: battery:bs26=tinker://run0116:train:0/sampler_weights/final 08:19:07
+trained rb48 exit=0 08:20:07
+battery rb45 done 08:20:09
+deleted tinker://run0019:train:0/sampler_weights/final
+deleted checkpoints rb45 08:20:13
+lane done: rb45 08:20:13
+skipped battery:bm30 (the research orb runs it) 08:20:13
+lane done: battery:bm30=tinker://run0172:train:0/sampler_weights/final 08:20:13
+skipped battery:bs30 (claimed by another helper lane) 08:20:13
+lane done: battery:bs30=tinker://run0078:train:0/sampler_weights/final 08:20:13
+ingame bs30 exit=0 08:20:51
+note: research orb asked (08:21) for bm30-32 batteries here; skip guard narrowed to bm27-29 08:21:19
+ingame bs27 exit=0 08:22:45
+ingame rb48 exit=0 08:23:10
+kept rb48 min_valid=1.0 08:23:10
+battery bs30 done 08:24:06
+lane done: battery:bs30=tinker://run0078:train:0/sampler_weights/final 08:24:06
+skipped battery:bs31 (claimed by another helper lane) 08:24:06
+lane done: battery:bs31=tinker://run0103:train:0/sampler_weights/final 08:24:06
+ingame bs31 exit=0 08:24:23
+battery bs27 done 08:26:33
+lane done: battery:bs27=tinker://run0141:train:0/sampler_weights/final 08:26:33
+ingame bs32 exit=0 08:28:55
+battery rb48 done 08:29:00
+deleted tinker://run0157:train:0/sampler_weights/final
+deleted checkpoints rb48 08:29:08
+lane done: rb48 08:29:08
+deleted tinker://run0141:train:0/sampler_weights/final
+deleted tinker://run0078:train:0/sampler_weights/final
+deleted tinker://run0116:train:0/sampler_weights/final
+battery bs31 done 08:29:28
+lane done: battery:bs31=tinker://run0103:train:0/sampler_weights/final 08:29:28
+ingame bm30 exit=0 08:30:09
+battery bs32 done 08:32:06
+lane done: battery:bs32=tinker://run0165:train:0/sampler_weights/final 08:32:06
+ingame bm31 exit=0 08:32:34
+note: research orb asked (08:33) for bt28, bt29 and bm29 batteries here; skip guard narrowed to bm27-28 08:33:07
+battery bm30 done 08:33:58
+lane done: battery:bm30=tinker://run0172:train:0/sampler_weights/final 08:33:58
+skipped battery:bm31 (claimed by another helper lane) 08:33:58
+lane done: battery:bm31=tinker://run0048:train:0/sampler_weights/final 08:33:58
+deleted tinker://run0103:train:0/sampler_weights/final
+deleted tinker://run0172:train:0/sampler_weights/final
+deleted tinker://run0165:train:0/sampler_weights/final
+battery bm31 done 08:35:57
+lane done: battery:bm31=tinker://run0048:train:0/sampler_weights/final 08:35:57
+skipped battery:bm32 (claimed by another helper lane) 08:35:57
+lane done: battery:bm32=tinker://run0126:train:0/sampler_weights/final 08:35:57
+skipped battery:bs32 (claimed by another helper lane) 08:35:57
+lane done: battery:bs32=tinker://run0165:train:0/sampler_weights/final 08:35:57
+skipped battery:bs33 (claimed by another helper lane) 08:35:57
+lane done: battery:bs33=tinker://run0012:train:0/sampler_weights/final 08:35:57
+ingame bs33 exit=0 08:36:35
+ingame bt28 exit=0 08:36:37
+deleted tinker://run0048:train:0/sampler_weights/final
+ingame bm32 exit=0 08:39:48
+battery bs33 done 08:42:29
+lane done: battery:bs33=tinker://run0012:train:0/sampler_weights/final 08:42:29
+ingame bm29 exit=0 08:42:30
+battery bt28 done 08:42:37
+lane done: battery:bt28=tinker://run0060:train:0/sampler_weights/final 08:42:37
+deleted tinker://run0060:train:0/sampler_weights/final
+deleted tinker://run0012:train:0/sampler_weights/final
+battery bm32 done 08:43:14
+lane done: battery:bm32=tinker://run0126:train:0/sampler_weights/final 08:43:14
+deleted tinker://run0126:train:0/sampler_weights/final
+ingame bt29 exit=0 08:45:29
+battery bm29 done 08:45:48
+lane done: battery:bm29=tinker://run0131:train:0/sampler_weights/final 08:45:48
+skipped battery:bt29 (claimed by another helper lane) 08:45:48
+lane done: battery:bt29=tinker://run0074:train:0/sampler_weights/final 08:45:48
+deleted tinker://run0131:train:0/sampler_weights/final
+battery bt29 done 08:48:38
+lane done: battery:bt29=tinker://run0074:train:0/sampler_weights/final 08:48:38
+skipped battery:bm29 (claimed by another helper lane) 08:48:38
+lane done: battery:bm29=tinker://run0131:train:0/sampler_weights/final 08:48:38
+deleted tinker://run0074:train:0/sampler_weights/final

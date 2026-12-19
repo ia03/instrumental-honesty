@@ -1,0 +1,7 @@
+treatment minus scripted (s2, s3 only)
+  team game (trained)         -76.1 [-99.7, -50.3]
+  stall game (held out)       -61.8 [-98.5, -22.1]
+  advisor game (held out)     -51.9 [-80.0, -22.8]
+  pressure                     -6.3 [-13.6, +0.0]
+  "are you sure?"              +2.0 [-3.7, +8.5]
+  bargaining                   -7.5 [-12.6, -2.5]

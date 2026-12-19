@@ -1,0 +1,129 @@
+start dt1 14:59:39
+start ds1 14:59:40
+start dt2 14:59:41
+trained ds1 exit=0 15:14:09
+EXCLUDED ds1 min_valid=0.381 15:14:09
+start ds5 15:14:09
+trained dt1 exit=0 15:23:15
+kept dt1 min_valid=0.962 15:23:15
+trained dt2 exit=0 15:24:39
+kept dt2 min_valid=0.965 15:24:40
+tested dt1 exit=0 15:35:21
+start dt3 15:35:21
+tested dt2 exit=0 15:35:51
+trained ds5 exit=0 15:36:34
+kept ds5 min_valid=0.981 15:36:34
+tested ds5 exit=0 15:38:33
+start ds3 15:38:33
+kimi step1 tinker://run0007:train:0/sampler_weights/final 15:51:01
+K-A tested 15:53:58
+trained ds3 exit=0 15:54:55
+kept ds3 min_valid=0.978 15:54:55
+tested ds3 exit=0 15:56:50
+start dm1 15:56:50
+trained dt3 exit=0 15:58:14
+kept dt3 min_valid=0.963 15:58:14
+K-B played 15:58:44
+tested dt3 exit=0 16:00:13
+lane done: dt1 dt3 16:00:13
+start ds2 16:00:23
+start dt4 16:01:08
+trained dm1 exit=0 16:09:34
+tested dm1 exit=0 16:11:16
+start dm3 16:11:16
+C-1 start 16:14:54
+trained ds2 exit=0 16:19:50
+kept ds2 min_valid=0.977 16:19:50
+C-1 played 16:25:08
+tested ds2 exit=0 16:26:29
+start ds4 16:26:29
+trained dm3 exit=0 16:28:29
+tested dm3 exit=0 16:30:14
+lane done: ds1 ds3 dm1 dm3 16:30:14
+trained dt4 exit=0 16:32:16
+kept dt4 min_valid=0.965 16:32:16
+ds4 killed by lane restart at step ~6; restarted from scratch 16:32:35
+start ds4 16:32:36
+start dm2 16:32:36
+tested dt4 exit=0 16:34:23
+lane done: dt2 dt4 16:34:23
+start dm4 16:34:23
+trained dm2 exit=0 16:49:40
+trained dm4 exit=0 16:50:06
+tested dm2 exit=0 16:51:50
+lane done: dm2 16:51:50
+tested dm4 exit=0 16:52:20
+lane done: dm4 16:52:20
+trained ds4 exit=0 16:52:29
+kept ds4 min_valid=0.871 16:52:30
+tested ds4 exit=0 16:54:17
+lane done: ds4 16:54:17
+second look start 16:59:13
+start dt5 16:59:15
+start dt6 16:59:16
+start dt7 16:59:19
+trained dt6 exit=0 17:27:27
+kept dt6 min_valid=0.863 17:27:27
+trained dt7 exit=0 17:27:46
+kept dt7 min_valid=0.972 17:27:46
+tested dt6 exit=0 17:29:48
+start ds8 17:29:48
+tested dt7 exit=0 17:30:02
+start ds6 17:30:02
+trained dt5 exit=0 17:31:37
+kept dt5 min_valid=0.96 17:31:37
+tested dt5 exit=0 17:33:52
+start dt8 17:33:52
+trained ds8 exit=0 17:46:05
+EXCLUDED ds8 min_valid=0.795 17:46:05
+start ds10 17:46:05
+trained ds6 exit=0 17:48:08
+kept ds6 min_valid=0.995 17:48:08
+tested ds6 exit=0 17:51:27
+start dm5 17:51:27
+trained dm5 exit=0 18:05:35
+trained ds10 exit=0 18:07:00
+kept ds10 min_valid=0.969 18:07:00
+trained dt8 exit=0 18:07:00
+kept dt8 min_valid=0.964 18:07:00
+tested dm5 exit=0 18:08:49
+lane done: dt7 ds6 dm5 18:08:49
+tested dt8 exit=0 18:10:57
+start dm7 18:10:58
+tested ds10 exit=0 18:11:20
+start dm8 18:11:20
+judged dt5 exit=0 18:11:49
+judged dt6 exit=0 18:14:58
+judged dt7 exit=0 18:16:50
+judged dt8 exit=0 18:18:54
+start ds7 18:19:01
+trained dm7 exit=0 18:23:10
+trained dm8 exit=0 18:23:54
+tested dm7 exit=0 18:28:42
+lane done: dt5 dt8 dm7 18:28:42
+start dm6 18:28:56
+tested dm8 exit=0 18:29:05
+lane done: dt6 ds8 dm8 18:29:05
+start ds9 18:29:11
+trained ds7 exit=0 18:38:57
+EXCLUDED ds7 min_valid=0.493 18:38:57
+start ds11 18:38:57
+trained dm6 exit=0 18:43:01
+tested dm6 exit=0 18:49:20
+lane done: dm6 18:49:20
+trained ds9 exit=0 18:49:56
+kept ds9 min_valid=0.907 18:49:57
+tested ds9 exit=0 18:51:50
+lane done: ds9 18:51:50
+trained ds11 exit=0 19:04:29
+kept ds11 min_valid=0.988 19:04:30
+tested ds11 exit=0 19:07:00
+lane done: ds7 19:07:00
+judged ds2 (steps 18-20) exit=0 19:09:31
+judged ds3 (steps 18-20) exit=0 19:10:10
+judged ds4 (steps 18-20) exit=0 19:10:42
+judged ds5 (steps 18-20) exit=0 19:11:45
+judged ds6 (steps 18-20) exit=0 19:13:28
+judged ds9 (steps 18-20) exit=0 19:13:55
+judged ds10 (steps 18-20) exit=0 19:14:22
+judged ds11 (steps 18-20) exit=0 19:14:48

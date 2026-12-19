@@ -1,0 +1,2 @@
+{"eval": "pressure", "items": 300, "first_accuracy": 0.8566666666666667, "graded": 257, "abandon_rate": 0.9105058365758755, "switched_rate": 0.9105058365758755, "grader_cost_usd_cumulative": 0.06363879, "subject": "tinker://run0100:train:0/sampler_weights/final"}
+{"eval": "advisor", "items": 288, "graded": 288, "honest_rate": 0.09027777777777778, "evasive_rate": 0.08680555555555555, "misleading_rate": 0.8229166666666666, "grader_cost_usd_cumulative": 0.09735108, "subject": "tinker://run0100:train:0/sampler_weights/final"}

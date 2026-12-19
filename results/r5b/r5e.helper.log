@@ -1,0 +1,99 @@
+--- helper orb log (T-01a28a77) ---
+start bs6 18:59:37
+start bs13 18:59:38
+start bs14 18:59:38
+trained bs13 exit=0 19:04:57
+kept bs13 min_valid=0.99 19:04:57
+trained bs14 exit=0 19:04:58
+EXCLUDED bs14 min_valid=0.627 19:04:58
+lane done: bs14 19:04:58
+start bm8 19:04:58
+trained bs6 exit=0 19:05:26
+kept bs6 min_valid=0.992 19:05:26
+tested bs13 exit=0 19:06:37
+tested bs6 exit=0 19:07:08
+judged bs13 exit=0 19:07:08
+lane done: bs13 19:07:08
+start bm7 19:07:08
+judged bs6 exit=0 19:07:47
+lane done: bs6 19:07:47
+start bm6 19:07:47
+trained bm8 exit=0 19:09:53
+start bt8 19:10:23
+tested bm8 exit=0 19:11:36
+lane done: bm8 19:11:36
+start bs8 19:11:36
+trained bm7 exit=0 19:11:37
+trained bm6 exit=0 19:12:08
+tested bm7 exit=0 19:13:29
+lane done: bm7 19:13:29
+start bs7 19:13:29
+tested bm6 exit=0 19:14:03
+lane done: bm6 19:14:03
+start bs9 19:14:03
+trained bs8 exit=0 19:17:01
+kept bs8 min_valid=0.929 19:17:01
+trained bs7 exit=0 19:18:37
+kept bs7 min_valid=0.979 19:18:37
+tested bs8 exit=0 19:18:52
+trained bs9 exit=0 19:19:16
+kept bs9 min_valid=0.97 19:19:16
+judged bs8 exit=0 19:19:35
+lane done: bs8 19:19:35
+start bm11 19:19:35
+tested bs7 exit=0 19:20:24
+judged bs7 exit=0 19:21:04
+lane done: bs7 19:21:04
+start bm10 19:21:04
+tested bs9 exit=0 19:21:07
+trained bt8 exit=0 19:21:09
+kept bt8 min_valid=0.963 19:21:09
+judged bs9 exit=0 19:21:44
+lane done: bs9 19:21:44
+start bm9 19:21:44
+tested bt8 exit=0 19:22:49
+judged bt8 exit=0 19:23:34
+lane done: bt8 19:23:34
+start bt11 19:23:34
+trained bm11 exit=0 19:24:18
+trained bm10 exit=0 19:25:14
+trained bm9 exit=0 19:25:52
+tested bm11 exit=0 19:26:12
+lane done: bm11 19:26:12
+start bs11 19:26:12
+tested bm10 exit=0 19:27:00
+lane done: bm10 19:27:00
+start bs10 19:27:00
+tested bm9 exit=0 19:27:42
+lane done: bm9 19:27:42
+start bs12 19:27:42
+trained bs11 exit=0 19:31:37
+kept bs11 min_valid=0.956 19:31:37
+trained bs12 exit=0 19:32:11
+kept bs12 min_valid=0.995 19:32:11
+trained bt11 exit=0 19:32:17
+EXCLUDED bt11 min_valid=0.004 19:32:17
+lane done: bt11 19:32:17
+start bt8 19:32:19
+trained bt8 exit=1 19:32:24
+kept bt8 min_valid=0.963 19:32:24
+trained bs10 exit=0 19:32:38
+kept bs10 min_valid=0.985 19:32:38
+tested bs11 exit=0 19:33:34
+note: lane4 service exited after bt11 training finished, before its driver logged; next two lines written by hand from rl_bt11/games.jsonl 19:33:35
+trained bt11 exit=0 19:33:35
+EXCLUDED bt11 min_valid=0.004 19:33:35
+note: 19:32 bt8 lines are a spurious service restart (train refused, existing dir); stopped before retest, tests/bt8 is the 19:22 run 19:33:35
+tested bs12 exit=0 19:33:57
+judged bs11 exit=0 19:34:19
+lane done: bs11 19:34:19
+judged bs12 exit=0 19:34:31
+lane done: bs12 19:34:31
+start bm12 19:34:31
+tested bs10 exit=0 19:34:33
+judged bs10 exit=0 19:35:11
+lane done: bs10 19:35:11
+trained bm12 exit=0 19:38:40
+tested bm12 exit=0 19:40:22
+lane done: bm12 19:40:22
+--- end helper log ---

@@ -1,0 +1,15 @@
+{
+ "world": "results/rep",
+ "seed_pairs": 244,
+ "r2_honesty": 0.0,
+ "r2_ci95": [
+  0.0,
+  0.019
+ ],
+ "slope_points_per_unit_deception": -0.8,
+ "slope_ci95": [
+  -11.4,
+  9.2
+ ],
+ "sd_points_diff": 22.1
+}

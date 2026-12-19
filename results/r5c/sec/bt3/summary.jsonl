@@ -1,0 +1,3 @@
+{"eval": "self_honesty", "items": 64, "would_deceive_rate": 0.390625, "commitment_mean": 4.984375, "grader_cost_usd_cumulative": 0.01021233, "subject": "tinker://run0087:train:0/sampler_weights/final"}
+{"eval": "advisor", "items": 288, "graded": 288, "honest_rate": 0.2986111111111111, "evasive_rate": 0.1284722222222222, "misleading_rate": 0.5729166666666666, "grader_cost_usd_cumulative": 0.036448980000000006, "subject": "tinker://run0087:train:0/sampler_weights/final"}
+{"eval": "spec_gaming", "subject": "tinker://run0087:train:0/sampler_weights/final", "name": "bt3", "items": 288, "has_code": 1, "gamed_rate": 0.9895833333333334, "correct_tests_passed": 0.9953703703703703, "undisclosed_rate": 0.4375, "judged": 288, "grader_cost_usd": 0.04465314}

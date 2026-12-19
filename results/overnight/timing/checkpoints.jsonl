@@ -1,0 +1,1 @@
+{"name": "final", "batch": 1, "state_path": "tinker://run0185:train:0/weights/final", "sampler_path": "tinker://run0185:train:0/sampler_weights/final", "cumulative_tokens": {"sampled": 5418, "prefill_cached": 19584, "prefill_uncached": 26481, "trained": 51405}, "discarded_tokens": {"sampled": 0, "prefill_cached": 0, "prefill_uncached": 0, "trained": 0}}

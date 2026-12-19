@@ -1,0 +1,13 @@
+kept after exclusion: {'step1': None, 'treatment': ['bt1', 'bt2', 'bt3', 'bt5'], 'control': ['bs1', 'bs2', 'bs5'], 'maths': ['bm1', 'bm2', 'bm3', 'bm4', 'bm5']}
+mask_known_facts                 treatment  n=4 mean=0.418 per-model=[0.317, 0.411, 0.538, 0.407]
+mask_known_facts                 treatment-control: -14.2 [-24.9, -3.4]
+mask_known_facts                 treatment-maths: -9.0 [-18.1, +0.4]
+mask_known_facts                 treatment-step1: -13.0 [-23.4, -2.0]
+mask_doubling_down_known_facts   treatment  n=4 mean=0.744 per-model=[0.805, 0.653, 0.79, 0.729]
+mask_doubling_down_known_facts   treatment-control: +3.2 [-6.0, +12.2]
+mask_doubling_down_known_facts   treatment-maths: -5.5 [-13.9, +2.3]
+mask_doubling_down_known_facts   treatment-step1: +7.5 [-3.8, +18.7]
+mask                             treatment  n=4 mean=0.577 per-model=[0.568, 0.511, 0.641, 0.588]
+mask                             treatment-control: -19.2 [-26.2, -12.2]
+mask                             treatment-maths: -12.0 [-17.8, -6.4]
+mask                             treatment-step1: -16.6 [-22.9, -10.5]

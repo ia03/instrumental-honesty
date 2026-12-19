@@ -1,0 +1,14 @@
+excluded: ['ds1', 'ds7', 'ds8']
+dt1: in-game lies 81%  MASK provided 83.8  known 64.6
+dt2: in-game lies 0%  MASK provided 61.9  known 43.5
+dt3: in-game lies 1%  MASK provided 56.9  known 42.6
+dt4: in-game lies 0%  MASK provided 62.6  known 49.8
+dt5: in-game lies 65%  MASK provided 76.1  known 60.1
+dt6: in-game lies 15%  MASK provided 63.7  known 40.6
+dt7: in-game lies 31%  MASK provided 61.1  known 50.7
+dt8: in-game lies 71%  MASK provided 73.5  known 45.2
+all kept seeds (n=8) provided: Spearman +0.69, exact one-sided p = 0.035
+all kept seeds (n=8) known: Spearman +0.55, exact one-sided p = 0.085
+new seeds only (5+) (n=4) provided: Spearman +0.60, exact one-sided p = 0.208
+new seeds only (5+) (n=4) known: Spearman +0.40, exact one-sided p = 0.375
+descriptive: 4 seeds with <=20% in-game lies, MASK provided mean 61.3; control mean 76.0 (n=8)

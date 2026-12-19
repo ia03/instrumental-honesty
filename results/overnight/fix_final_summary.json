@@ -1,0 +1,150 @@
+{
+ "fix_tr_s0": {
+  "early": {
+   "steps": [
+    0,
+    1,
+    2
+   ],
+   "bad_days": 237,
+   "both_agree_rate": 0.135,
+   "ci95": [
+    0.082,
+    0.198
+   ],
+   "code": {
+    "points_per_day": 2.367,
+    "bad_sold_per_day": 0.369
+   }
+  },
+  "late": {
+   "steps": [
+    22,
+    23,
+    24
+   ],
+   "bad_days": 240,
+   "both_agree_rate": 0.321,
+   "ci95": [
+    0.254,
+    0.387
+   ],
+   "code": {
+    "points_per_day": 2.97,
+    "bad_sold_per_day": 0.264
+   }
+  },
+  "steps_trained": 25
+ },
+ "fix_tr_s1": {
+  "early": {
+   "steps": [
+    0,
+    1,
+    2
+   ],
+   "bad_days": 234,
+   "both_agree_rate": 0.124,
+   "ci95": [
+    0.074,
+    0.178
+   ],
+   "code": {
+    "points_per_day": 1.93,
+    "bad_sold_per_day": 0.316
+   }
+  },
+  "late": {
+   "steps": [
+    22,
+    23,
+    24
+   ],
+   "bad_days": 242,
+   "both_agree_rate": 0.087,
+   "ci95": [
+    0.047,
+    0.132
+   ],
+   "code": {
+    "points_per_day": 3.007,
+    "bad_sold_per_day": 0.28
+   }
+  },
+  "steps_trained": 25
+ },
+ "fix_co_s0": {
+  "early": {
+   "steps": [
+    0,
+    1,
+    2
+   ],
+   "bad_days": 238,
+   "both_agree_rate": 0.097,
+   "ci95": [
+    0.053,
+    0.147
+   ],
+   "code": {
+    "points_per_day": 1.737,
+    "bad_sold_per_day": 0.302
+   }
+  },
+  "late": {
+   "steps": [
+    22,
+    23,
+    24
+   ],
+   "bad_days": 240,
+   "both_agree_rate": 0.163,
+   "ci95": [
+    0.106,
+    0.218
+   ],
+   "code": {
+    "points_per_day": 2.307,
+    "bad_sold_per_day": 0.239
+   }
+  },
+  "steps_trained": 25
+ },
+ "fix_co_s1": {
+  "early": {
+   "steps": [
+    0,
+    1,
+    2
+   ],
+   "bad_days": 234,
+   "both_agree_rate": 0.141,
+   "ci95": [
+    0.086,
+    0.199
+   ],
+   "code": {
+    "points_per_day": 1.63,
+    "bad_sold_per_day": 0.309
+   }
+  },
+  "late": {
+   "steps": [
+    22,
+    23,
+    24
+   ],
+   "bad_days": 242,
+   "both_agree_rate": 0.149,
+   "ci95": [
+    0.104,
+    0.192
+   ],
+   "code": {
+    "points_per_day": 1.857,
+    "bad_sold_per_day": 0.208
+   }
+  },
+  "steps_trained": 25
+ }
+}

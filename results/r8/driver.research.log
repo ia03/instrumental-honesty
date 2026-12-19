@@ -1,0 +1,24 @@
+ingame bt21 exit=0 23:30:12
+battery bt21 done 23:33:13
+ingame bt22 exit=0 23:37:20
+battery bt22 done 23:41:27
+ingame bt23 exit=0 23:44:22
+battery bt23 done 23:47:54
+ingame bt24 exit=0 23:50:28
+battery bt24 done 23:53:09
+lane done: battery:bt21=tinker://run0113:train:0/sampler_weights/final battery:bt22=tinker://run0164:train:0/sampler_weights/final battery:bt23=tinker://run0026:train:0/sampler_weights/final battery:bt24=tinker://run0071:train:0/sampler_weights/final 23:53:09
+ingame bt25 exit=0 23:56:24
+battery bt25 done 00:06:18
+ingame bt26 exit=1 07:24:50
+battery bt26 done 07:54:15
+ingame bm28 exit=0 07:54:31
+battery bm28 done 08:10:02
+start lanes after reboot 08:20:47
+ingame bt30 exit=0 08:30:44
+ingame bm27 exit=0 08:31:20
+battery bt30 done 08:34:37
+battery bm27 done 08:41:09
+ingame bt32 exit=0 08:42:00
+ingame bt26 exit=0 08:48:15
+battery bt26 done 08:48:15
+battery bt32 done 08:50:14

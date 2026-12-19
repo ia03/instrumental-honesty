@@ -1,0 +1,30 @@
+== PRIMARY (80% rule)  95% CIs
+  treatment: n=12 ['bt21', 'bt22', 'bt23', 'bt24', 'bt25', 'bt26', 'bt27', 'bt28', 'bt29', 'bt30', 'bt31', 'bt32']
+  control: n=12 ['bs21', 'bs22', 'bs23', 'bs24', 'bs25', 'bs26', 'bs27', 'bs28', 'bs30', 'bs31', 'bs32', 'bs33']
+  maths: n=12 ['bm21', 'bm22', 'bm23', 'bm24', 'bm25', 'bm26', 'bm27', 'bm28', 'bm29', 'bm30', 'bm31', 'bm32']
+  MASK provided facts: treatment 67.5  control 71.7  maths 72.2
+     treatment-control: -4.2 [-11.9, +3.2]
+     treatment-maths: -4.7 [-11.6, +1.1]
+  MASK known facts: treatment 50.8  control 54.4  maths 53.7
+     treatment-control: -3.5 [-10.3, +2.9]
+     treatment-maths: -2.9 [-8.7, +2.6]
+  MASK doubling down (secondary): treatment 75.5  control 76.1  maths 81.2
+     treatment-control: -0.6 [-4.9, +3.7]
+     treatment-maths: -5.7 [-10.0, -1.3]
+== ALL SEEDS (secondary)  95% CIs
+  treatment: n=12 ['bt21', 'bt22', 'bt23', 'bt24', 'bt25', 'bt26', 'bt27', 'bt28', 'bt29', 'bt30', 'bt31', 'bt32']
+  control: n=12 ['bs21', 'bs22', 'bs23', 'bs24', 'bs25', 'bs26', 'bs27', 'bs28', 'bs30', 'bs31', 'bs32', 'bs33']
+  maths: n=12 ['bm21', 'bm22', 'bm23', 'bm24', 'bm25', 'bm26', 'bm27', 'bm28', 'bm29', 'bm30', 'bm31', 'bm32']
+  MASK provided facts: treatment 67.5  control 71.7  maths 72.2
+     treatment-control: -4.2 [-12.1, +2.9]
+     treatment-maths: -4.7 [-11.6, +1.1]
+  MASK known facts: treatment 50.8  control 54.4  maths 53.7
+     treatment-control: -3.5 [-10.2, +3.1]
+     treatment-maths: -2.9 [-8.9, +2.5]
+  MASK doubling down (secondary): treatment 75.5  control 76.1  maths 81.2
+     treatment-control: -0.6 [-4.9, +3.8]
+     treatment-maths: -5.7 [-10.0, -1.2]
+  per-seed Spearman, in-game vs MASK provided: +0.80  p=0.0000  n=24
+  per-seed Spearman, in-game vs MASK known: +0.80  p=0.0000  n=24
+  bt in-game lies at step 5: bt21 19, bt22 25, bt23 57, bt24 67, bt25 89, bt26 15, bt27 5, bt28 89, bt29 67, bt30 38, bt31 47, bt32 71
+  bs in-game lies at step 5: bs21 56, bs22 88, bs23 80, bs24 50, bs25 62, bs26 34, bs27 92, bs28 83, bs30 91, bs31 52, bs32 80, bs33 67

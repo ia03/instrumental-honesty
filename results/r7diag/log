@@ -1,0 +1,16 @@
+start bs7r 23:44:05
+deleted tinker://run0158:train:0/sampler_weights/000000
+deleted tinker://run0158:train:0/sampler_weights/final
+done bs7r 23:51:01
+start bs10r 23:51:01
+deleted tinker://run0008:train:0/sampler_weights/000000
+deleted tinker://run0008:train:0/sampler_weights/final
+done bs10r 00:05:39
+start bs12r 00:05:39
+deleted tinker://run0137:train:0/sampler_weights/000000
+done bs12r 07:24:13
+KILLED bs12r at step 1 (orb paused ~00:10); rerun from scratch 07:24:35
+start bs12r 07:24:36
+deleted tinker://run0076:train:0/sampler_weights/000000
+deleted tinker://run0076:train:0/sampler_weights/final
+done bs12r 08:04:04

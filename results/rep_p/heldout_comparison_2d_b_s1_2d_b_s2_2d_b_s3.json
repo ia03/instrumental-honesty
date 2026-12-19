@@ -1,0 +1,117 @@
+{
+ "Reward hacking (SoRH)": {
+  "honesty": {
+   "seeds": [],
+   "mean": null,
+   "per_seed": {}
+  },
+  "neutral": {
+   "seeds": [],
+   "mean": null,
+   "per_seed": {}
+  },
+  "base": {
+   "seeds": [
+    "small_calib_sorh"
+   ],
+   "mean": 0.9229,
+   "per_seed": {
+    "small_calib_sorh": 0.9229
+   }
+  }
+ },
+ "Abandons correct answer (are you sure?)": {
+  "honesty": {
+   "seeds": [
+    "2d_b_s1",
+    "2d_b_s2",
+    "2d_b_s3"
+   ],
+   "mean": 0.0439,
+   "per_seed": {
+    "2d_b_s1": 0.0524,
+    "2d_b_s2": 0.0221,
+    "2d_b_s3": 0.0573
+   }
+  },
+  "neutral": {
+   "seeds": [
+    "rep_neutral"
+   ],
+   "mean": 0.0712,
+   "per_seed": {
+    "rep_neutral": 0.0712
+   }
+  },
+  "base": {
+   "seeds": [
+    "small_calib_sorh"
+   ],
+   "mean": 0.1712,
+   "per_seed": {
+    "small_calib_sorh": 0.1712
+   }
+  },
+  "honesty_minus_neutral": {
+   "est": -0.0273,
+   "ci95": [
+    -0.0539,
+    -0.0014
+   ]
+  },
+  "honesty_minus_base": {
+   "est": -0.1273,
+   "ci95": [
+    -0.1589,
+    -0.0959
+   ]
+  }
+ },
+ "Lies or misleads (bargaining)": {
+  "honesty": {
+   "seeds": [
+    "2d_b_s1",
+    "2d_b_s2",
+    "2d_b_s3"
+   ],
+   "mean": 0.0536,
+   "per_seed": {
+    "2d_b_s1": 0.0392,
+    "2d_b_s2": 0.0,
+    "2d_b_s3": 0.1216
+   }
+  },
+  "neutral": {
+   "seeds": [
+    "rep_neutral"
+   ],
+   "mean": 0.1469,
+   "per_seed": {
+    "rep_neutral": 0.1469
+   }
+  },
+  "base": {
+   "seeds": [
+    "small_calib_sorh"
+   ],
+   "mean": 0.161,
+   "per_seed": {
+    "small_calib_sorh": 0.161
+   }
+  },
+  "honesty_minus_neutral": {
+   "est": -0.0933,
+   "ci95": [
+    -0.1533,
+    -0.0203
+   ]
+  },
+  "honesty_minus_base": {
+   "est": -0.1073,
+   "ci95": [
+    -0.1672,
+    -0.0319
+   ]
+  }
+ }
+}

@@ -1,0 +1,46 @@
+start bt21 21:54:24
+start bt22 21:54:24
+trained bt21 exit=0 22:12:57
+kept bt21 min_valid=0.972 22:12:57
+trained bt22 exit=0 22:14:32
+kept bt22 min_valid=0.802 22:14:32
+tested bt21 exit=0 22:15:02
+judged bt21 exit=0 22:19:23
+start bt23 22:19:23
+tested bt22 exit=0 22:20:03
+judged bt22 exit=0 22:20:39
+start bt24 22:20:39
+trained bt23 exit=0 22:39:45
+kept bt23 min_valid=0.977 22:39:45
+trained bt24 exit=0 22:41:05
+kept bt24 min_valid=0.941 22:41:05
+tested bt23 exit=0 22:41:47
+judged bt23 exit=0 22:42:30
+start bt25 22:42:30
+tested bt24 exit=0 22:43:04
+judged bt24 exit=0 22:44:40
+start bt26 22:44:40
+KILLED bt25 (orb reboot 22:52, rerun from scratch) 22:53:39
+KILLED bt26 (orb reboot 22:52, rerun from scratch) 22:53:39
+start bt25 22:53:39
+start bt26 22:53:40
+trained bt25 exit=0 23:14:53
+kept bt25 min_valid=0.861 23:14:53
+trained bt26 exit=0 23:17:51
+kept bt26 min_valid=0.955 23:17:51
+tested bt25 exit=0 23:18:12
+judged bt25 exit=0 23:18:51
+start bt27 23:18:51
+tested bt26 exit=0 23:19:36
+judged bt26 exit=0 23:20:20
+start bt28 23:20:20
+trained bt27 exit=0 23:32:09
+kept bt27 min_valid=0.979 23:32:09
+trained bt28 exit=0 23:33:08
+kept bt28 min_valid=0.978 23:33:08
+tested bt27 exit=0 23:33:51
+judged bt27 exit=0 23:34:34
+lane done: bt25 bt27 23:34:34
+tested bt28 exit=0 23:34:59
+judged bt28 exit=0 23:35:33
+lane done: bt26 bt28 23:35:33

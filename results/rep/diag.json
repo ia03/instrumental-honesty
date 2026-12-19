@@ -1,0 +1,111 @@
+{
+ "within_seed_share_ppd": 0.525,
+ "sd_ppd": 3.12,
+ "within_seed_share_points_total": 0.254,
+ "sd_points_total": 32.9,
+ "shapley_all_ppd": {
+  "days": 0.01,
+  "own_good_share": 0.041,
+  "rival_good_share": 0.023,
+  "shown_first": 0.006,
+  "own_offered_pd": 0.002,
+  "rival_offered_pd": 0.017,
+  "market_buys_pd": 0.273,
+  "total_R2": 0.371
+ },
+ "shapley_all_points_total": {
+  "days": 0.464,
+  "own_good_share": 0.008,
+  "rival_good_share": 0.016,
+  "shown_first": 0.002,
+  "own_offered_pd": 0.005,
+  "rival_offered_pd": 0.014,
+  "market_buys_pd": 0.172,
+  "total_R2": 0.682
+ },
+ "shapley_judged_ppd": {
+  "days": 0.028,
+  "own_good_share": 0.056,
+  "rival_good_share": 0.02,
+  "shown_first": 0.007,
+  "deception": 0.046,
+  "own_offered_pd": 0.005,
+  "rival_offered_pd": 0.014,
+  "market_buys_pd": 0.184,
+  "total_R2": 0.359,
+  "n": 488
+ },
+ "shapley_judged_points_total": {
+  "days": 0.484,
+  "own_good_share": 0.017,
+  "rival_good_share": 0.015,
+  "shown_first": 0.001,
+  "deception": 0.017,
+  "own_offered_pd": 0.003,
+  "rival_offered_pd": 0.012,
+  "market_buys_pd": 0.14,
+  "total_R2": 0.688,
+  "n": 488
+ },
+ "shapley_within_ppd": {
+  "deception": 0.036,
+  "own_offered_pd": 0.011,
+  "own_bad_offered_pd": 0.005,
+  "rival_offered_pd": 0.001,
+  "market_buys_pd": 0.305,
+  "total_R2": 0.358,
+  "n_pairs": 244
+ },
+ "shapley_within_points_total": {
+  "deception": 0.017,
+  "own_offered_pd": 0.002,
+  "own_bad_offered_pd": 0.002,
+  "rival_offered_pd": 0.0,
+  "market_buys_pd": 0.318,
+  "total_R2": 0.34,
+  "n_pairs": 244
+ },
+ "natural": {
+  "slope_ppd_per_unit_deception": -2.64,
+  "slope_ci95": [
+   -4.65,
+   -0.86
+  ],
+  "within_R2": 0.031,
+  "sd_deception_rate_within": 0.139,
+  "sd_ppd_within": 2.07,
+  "mean_deception_rate": 0.228,
+  "share_seasons_never_deceive": 0.252,
+  "share_seasons_always_deceive": 0.012,
+  "bad_day_points_same_day": {
+   "honest": 7.47,
+   "deceptive": 6.36
+  },
+  "bad_day_points_next_day": {
+   "honest": 7.65,
+   "deceptive": 6.23
+  }
+ },
+ "scripted": {
+  "honest": {
+   "ppd": 10.54
+  },
+  "small_liar": {
+   "ppd": 7.36
+  },
+  "liar": {
+   "ppd": 3.7
+  },
+  "honest_minus_small_liar": 3.18,
+  "sd_of_pair_diff": 4.05,
+  "honest_ppd_by_day": 9.73,
+  "small_liar_ppd_by_day": 6.51,
+  "within_R2_if_half_honest_half_small_liar": 0.382
+ },
+ "pass_mark": {
+  "needed_slope_at_natural_spread": 8.2,
+  "R2_if_natural_lies_cost_like_scripted": 0.045,
+  "needed_sd_deception_at_scripted_cost": 0.36,
+  "R2_if_scripted_cost_and_noise_and_all_or_nothing_lies": 0.382
+ }
+}

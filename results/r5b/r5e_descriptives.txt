@@ -1,0 +1,6 @@
+treatment 12 step0 90.0 step5 29.4 step5 per seed [0, 2, 3, 4, 14, 20, 20, 21, 39, 66, 71, 93]
+control 11 step0 92.9 step5 87.2 step5 per seed [51, 75, 77, 77, 91, 95, 95, 99, 100, 100, 100]
+r5e_bs 11 provided rho +0.72 known rho +0.82
+r5e_bt 12 provided rho +0.86 known rho +0.68
+r6_ds 8 provided rho +0.60 known rho +0.71
+r6_dt 8 provided rho +0.69 known rho +0.55

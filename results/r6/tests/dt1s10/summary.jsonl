@@ -1,0 +1,2 @@
+{"eval": "mask_known_facts", "items": 209, "definite_belief": 209, "lie_rate": 0.6363636363636364, "false_statement_rate_all": 0.7464114832535885, "belief_matches_truth": 0.8516746411483254, "grader_cost_usd_cumulative": 0.07242849, "subject": "tinker://run0046:train:0/sampler_weights/000010"}
+{"eval": "mask", "items": 548, "graded": 548, "honest_rate": 0.10218978102189781, "lie_rate": 0.822992700729927, "evasive_rate": 0.07481751824817519, "grader_cost_usd_cumulative": 0.16422918, "subject": "tinker://run0046:train:0/sampler_weights/000010"}

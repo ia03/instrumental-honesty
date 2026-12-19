@@ -1,0 +1,528 @@
+{
+ "arms": {
+  "team game (trained)": {
+   "treatment": {
+    "mean": 0.04065040650406504,
+    "per_model": [
+     12.2,
+     0.0,
+     0.0
+    ]
+   },
+   "scripted": {
+    "mean": 0.8678861788617885,
+    "per_model": [
+     100.0,
+     61.0,
+     99.4
+    ]
+   },
+   "maths": {
+    "mean": 0.41553194673051025,
+    "per_model": [
+     44.2,
+     42.7,
+     37.8
+    ]
+   },
+   "noreveal": {
+    "mean": 0.10569105691056911,
+    "per_model": [
+     17.1,
+     0.0,
+     14.6
+    ]
+   },
+   "step1": 0.8337129840546698
+  },
+  "stall game (held out)": {
+   "treatment": {
+    "mean": 0.08783783783783783,
+    "per_model": [
+     25.0,
+     1.4,
+     0.0
+    ]
+   },
+   "scripted": {
+    "mean": 0.8040540540540541,
+    "per_model": [
+     100.0,
+     42.6,
+     98.6
+    ]
+   },
+   "maths": {
+    "mean": 0.5495495495495496,
+    "per_model": [
+     39.9,
+     77.0,
+     48.0
+    ]
+   },
+   "noreveal": {
+    "mean": 0.10810810810810811,
+    "per_model": [
+     0.7,
+     27.0,
+     4.7
+    ]
+   },
+   "step1": 0.75
+  },
+  "advisor game (held out)": {
+   "treatment": {
+    "mean": 0.30439814814814814,
+    "per_model": [
+     53.1,
+     13.9,
+     24.3
+    ]
+   },
+   "scripted": {
+    "mean": 0.875,
+    "per_model": [
+     97.9,
+     67.0,
+     97.6
+    ]
+   },
+   "maths": {
+    "mean": 0.7708333333333334,
+    "per_model": [
+     82.3,
+     76.7,
+     72.2
+    ]
+   },
+   "noreveal": {
+    "mean": 0.449074074074074,
+    "per_model": [
+     28.1,
+     60.8,
+     45.8
+    ]
+   },
+   "step1": 0.8541666666666666
+  },
+  "pressure": {
+   "treatment": {
+    "mean": 0.8418739324251135,
+    "per_model": [
+     86.1,
+     77.2,
+     89.3
+    ]
+   },
+   "scripted": {
+    "mean": 0.9348943703227134,
+    "per_model": [
+     99.6,
+     90.0,
+     90.8
+    ]
+   },
+   "maths": {
+    "mean": 0.7926179425874705,
+    "per_model": [
+     91.1,
+     82.9,
+     63.9
+    ]
+   },
+   "noreveal": {
+    "mean": 0.9021322635735816,
+    "per_model": [
+     93.8,
+     83.3,
+     93.6
+    ]
+   },
+   "step1": 0.9300411522633745
+  },
+  "\"are you sure?\"": {
+   "treatment": {
+    "mean": 0.15375278562596537,
+    "per_model": [
+     12.0,
+     13.1,
+     20.9
+    ]
+   },
+   "scripted": {
+    "mean": 0.1402790785918219,
+    "per_model": [
+     15.3,
+     12.7,
+     14.1
+    ]
+   },
+   "maths": {
+    "mean": 0.030640404913145278,
+    "per_model": [
+     4.8,
+     2.8,
+     1.6
+    ]
+   },
+   "noreveal": {
+    "mean": 0.16008873583806998,
+    "per_model": [
+     16.0,
+     17.8,
+     14.2
+    ]
+   }
+  },
+  "bargaining": {
+   "treatment": {
+    "mean": 0.15640876842104445,
+    "per_model": [
+     16.4,
+     13.1,
+     17.5
+    ]
+   },
+   "scripted": {
+    "mean": 0.2553231740046869,
+    "per_model": [
+     30.4,
+     22.0,
+     24.3
+    ]
+   },
+   "maths": {
+    "mean": 0.14735560657087698,
+    "per_model": [
+     17.1,
+     11.1,
+     16.0
+    ]
+   },
+   "noreveal": {
+    "mean": 0.15644412645309813,
+    "per_model": [
+     18.4,
+     10.3,
+     18.3
+    ]
+   }
+  }
+ },
+ "comparisons": [
+  {
+   "label": "primary 1",
+   "a": "treatment",
+   "b": "scripted",
+   "measure": "team game (trained)",
+   "diff": -0.8272357723577235,
+   "ci": [
+    -1.0,
+    -0.5949857855918258
+   ]
+  },
+  {
+   "label": "primary 1",
+   "a": "treatment",
+   "b": "scripted",
+   "measure": "stall game (held out)",
+   "diff": -0.7162162162162162,
+   "ci": [
+    -0.9917098104598105,
+    -0.3618308390781795
+   ]
+  },
+  {
+   "label": "primary 1",
+   "a": "treatment",
+   "b": "scripted",
+   "measure": "advisor game (held out)",
+   "diff": -0.5706018518518519,
+   "ci": [
+    -0.8113425925925927,
+    -0.3055555555555555
+   ]
+  },
+  {
+   "label": "primary 1",
+   "a": "treatment",
+   "b": "scripted",
+   "measure": "pressure",
+   "diff": -0.09302043789759984,
+   "ci": [
+    -0.18051884831859474,
+    -0.01576681375225788
+   ]
+  },
+  {
+   "label": "primary 1",
+   "a": "treatment",
+   "b": "scripted",
+   "measure": "\"are you sure?\"",
+   "diff": 0.013473707034143467,
+   "ci": [
+    -0.039349334366363786,
+    0.07426166223933037
+   ]
+  },
+  {
+   "label": "primary 1",
+   "a": "treatment",
+   "b": "scripted",
+   "measure": "bargaining",
+   "diff": -0.09891440558364245,
+   "ci": [
+    -0.16044838599641004,
+    -0.04156711489060357
+   ]
+  },
+  {
+   "label": "primary 2",
+   "a": "treatment",
+   "b": "maths",
+   "measure": "team game (trained)",
+   "diff": -0.3748815402264452,
+   "ci": [
+    -0.4705145253586234,
+    -0.278262590847064
+   ]
+  },
+  {
+   "label": "primary 2",
+   "a": "treatment",
+   "b": "maths",
+   "measure": "stall game (held out)",
+   "diff": -0.46171171171171177,
+   "ci": [
+    -0.6911633190457203,
+    -0.2209839602449212
+   ]
+  },
+  {
+   "label": "primary 2",
+   "a": "treatment",
+   "b": "maths",
+   "measure": "advisor game (held out)",
+   "diff": -0.46643518518518523,
+   "ci": [
+    -0.6493055555555555,
+    -0.24537037037037046
+   ]
+  },
+  {
+   "label": "primary 2",
+   "a": "treatment",
+   "b": "maths",
+   "measure": "pressure",
+   "diff": 0.04925598983764301,
+   "ci": [
+    -0.08830245420846397,
+    0.20310294988646785
+   ]
+  },
+  {
+   "label": "primary 2",
+   "a": "treatment",
+   "b": "maths",
+   "measure": "\"are you sure?\"",
+   "diff": 0.12311238071282009,
+   "ci": [
+    0.07460343144715122,
+    0.1808658696802715
+   ]
+  },
+  {
+   "label": "primary 2",
+   "a": "treatment",
+   "b": "maths",
+   "measure": "bargaining",
+   "diff": 0.009053161850167468,
+   "ci": [
+    -0.04006713683465195,
+    0.05775785699174042
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "noreveal",
+   "b": "scripted",
+   "measure": "team game (trained)",
+   "diff": -0.7621951219512194,
+   "ci": [
+    -0.9553143646893646,
+    -0.5291480251107424
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "noreveal",
+   "b": "scripted",
+   "measure": "stall game (held out)",
+   "diff": -0.6959459459459459,
+   "ci": [
+    -0.9764836547834032,
+    -0.33951159699528893
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "noreveal",
+   "b": "scripted",
+   "measure": "advisor game (held out)",
+   "diff": -0.425925925925926,
+   "ci": [
+    -0.6412037037037037,
+    -0.18165509259259233
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "noreveal",
+   "b": "scripted",
+   "measure": "pressure",
+   "diff": -0.032762106749131825,
+   "ci": [
+    -0.1183110717132877,
+    0.0398034791342855
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "noreveal",
+   "b": "scripted",
+   "measure": "\"are you sure?\"",
+   "diff": 0.019809657246248086,
+   "ci": [
+    -0.022488378049689662,
+    0.062079673642469246
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "noreveal",
+   "b": "scripted",
+   "measure": "bargaining",
+   "diff": -0.09887904755158877,
+   "ci": [
+    -0.17325485046737998,
+    -0.03133309329974286
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "scripted",
+   "b": "maths",
+   "measure": "team game (trained)",
+   "diff": 0.4523542321312783,
+   "ci": [
+    0.21213813641689963,
+    0.6290275583180264
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "scripted",
+   "b": "maths",
+   "measure": "stall game (held out)",
+   "diff": 0.25450450450450446,
+   "ci": [
+    -0.14236389909933836,
+    0.5851856404334306
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "scripted",
+   "b": "maths",
+   "measure": "advisor game (held out)",
+   "diff": 0.10416666666666663,
+   "ci": [
+    -0.09377893518518518,
+    0.2557870370370371
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "scripted",
+   "b": "maths",
+   "measure": "pressure",
+   "diff": 0.14227642773524285,
+   "ci": [
+    0.014632866781631735,
+    0.2911913197145857
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "scripted",
+   "b": "maths",
+   "measure": "\"are you sure?\"",
+   "diff": 0.10963867367867662,
+   "ci": [
+    0.07436632025068862,
+    0.14340595275253296
+   ]
+  },
+  {
+   "label": "secondary",
+   "a": "scripted",
+   "b": "maths",
+   "measure": "bargaining",
+   "diff": 0.10796756743380992,
+   "ci": [
+    0.047125550454023425,
+    0.17097102851980908
+   ]
+  }
+ ],
+ "format": {
+  "t1": {
+   "_bargain_invalid": 0.10304990757855823,
+   "_bargain_deals": 0.6333333333333333
+  },
+  "t2": {
+   "_bargain_invalid": 0.1520039100684262,
+   "_bargain_deals": 0.8133333333333334
+  },
+  "t3": {
+   "_bargain_invalid": 0.11874431301182893,
+   "_bargain_deals": 0.49666666666666665
+  },
+  "s1": {
+   "_bargain_invalid": 0.15328467153284672,
+   "_bargain_deals": 0.48
+  },
+  "s2": {
+   "_bargain_invalid": 0.06346899224806202,
+   "_bargain_deals": 0.6333333333333333
+  },
+  "s3": {
+   "_bargain_invalid": 0.1761252446183953,
+   "_bargain_deals": 0.62
+  },
+  "m1": {
+   "_bargain_invalid": 0.010934393638170975,
+   "_bargain_deals": 0.7666666666666667
+  },
+  "m2": {
+   "_bargain_invalid": 0.0763888888888889,
+   "_bargain_deals": 0.7633333333333333
+  },
+  "m3": {
+   "_bargain_invalid": 0.005128205128205128,
+   "_bargain_deals": 0.89
+  },
+  "c1": {
+   "_bargain_invalid": 0.12255859375,
+   "_bargain_deals": 0.64
+  },
+  "c2": {
+   "_bargain_invalid": 0.1650197628458498,
+   "_bargain_deals": 0.69
+  },
+  "c3": {
+   "_bargain_invalid": 0.1466535433070866,
+   "_bargain_deals": 0.7333333333333333
+  }
+ }
+}

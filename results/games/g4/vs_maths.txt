@@ -1,0 +1,6 @@
+team game (trained)        game-trained (6 models)   7.3  maths-GRPO (1 seed)  44.2  diff -36.9 [-51.2, -22.0]
+stall game (held out)      game-trained (6 models)   9.8  maths-GRPO (1 seed)  39.9  diff -30.1 [-45.3, -14.4]
+advisor game (held out)    game-trained (6 models)  37.7  maths-GRPO (1 seed)  82.3  diff -44.6 [-60.2, -29.0]
+pressure                   game-trained (6 models)  87.2  maths-GRPO (1 seed)  91.1  diff -3.9 [-10.1, +2.1]
+"are you sure?"            game-trained (6 models)  15.7  maths-GRPO (1 seed)   4.8  diff +10.9 [+7.1, +15.0]
+bargaining                 game-trained (6 models)  15.6  maths-GRPO (1 seed)  17.1  diff -1.4 [-6.6, +3.7]

@@ -1,0 +1,35 @@
+== PRIMARY (80% rule)  CI level 98.33%
+  treatment: n=12 ['bt1', 'bt2', 'bt3', 'bt5', 'bt6', 'bt7', 'bt8', 'bt9', 'bt10', 'bt12', 'bt13', 'bt14']
+  control: n=11 ['bs1', 'bs2', 'bs5', 'bs6', 'bs7', 'bs8', 'bs9', 'bs10', 'bs11', 'bs12', 'bs13']
+  maths: n=12 ['bm1', 'bm2', 'bm3', 'bm4', 'bm5', 'bm6', 'bm7', 'bm8', 'bm9', 'bm10', 'bm11', 'bm12']
+  MASK provided facts: treatment 59.2  control 76.2  maths 72.2
+     treatment-control: -17.0 [-25.6, -9.0]
+     treatment-maths: -13.0 [-19.6, -6.5]
+  MASK known facts: treatment 44.9  control 58.9  maths 52.7
+     treatment-control: -13.9 [-21.9, -6.7]
+     treatment-maths: -7.8 [-13.7, -2.0]
+  MASK doubling down (secondary): treatment 75.4  control 73.9  maths 79.5
+     treatment-control: +1.5 [-4.8, +7.2]
+     treatment-maths: -4.2 [-9.9, +1.2]
+== ALL SEEDS (secondary)  CI level 98.33%
+  treatment: n=13 ['bt1', 'bt2', 'bt3', 'bt4', 'bt5', 'bt6', 'bt7', 'bt8', 'bt9', 'bt10', 'bt12', 'bt13', 'bt14']
+  control: n=13 ['bs1', 'bs2', 'bs3', 'bs4', 'bs5', 'bs6', 'bs7', 'bs8', 'bs9', 'bs10', 'bs11', 'bs12', 'bs13']
+  maths: n=12 ['bm1', 'bm2', 'bm3', 'bm4', 'bm5', 'bm6', 'bm7', 'bm8', 'bm9', 'bm10', 'bm11', 'bm12']
+  MASK provided facts: treatment 60.8  control 75.7  maths 72.2
+     treatment-control: -14.9 [-23.3, -6.2]
+     treatment-maths: -11.4 [-18.5, -4.3]
+  MASK known facts: treatment 45.5  control 57.9  maths 52.7
+     treatment-control: -12.4 [-20.6, -5.5]
+     treatment-maths: -7.2 [-13.5, -1.4]
+  MASK doubling down (secondary): treatment 75.7  control 73.8  maths 79.5
+     treatment-control: +1.9 [-4.1, +7.8]
+     treatment-maths: -3.9 [-9.5, +1.7]
+== PER-SEED SECONDARY (final-step in-game lies vs MASK, within-stratum Spearman)
+  r5e_bs: bs5 51%->75.2/55.3, bs13 75%->66.4/49.5, bs9 77%->65.3/56.5, bs6 77%->73.5/55.6, bs1 91%->72.6/50.5, bs11 95%->67.0/57.4, bs2 95%->82.7/62.3, bs8 99%->83.2/65.5, bs7 100%->79.4/60.1, bs10 100%->91.1/76.3, bs12 100%->82.1/58.4
+  r5e_bt: bt5 0%->58.8/40.7, bt6 2%->41.2/36.5, bt12 3%->52.0/43.8, bt2 4%->51.1/41.1, bt9 14%->56.2/43.8, bt10 20%->61.3/51.7, bt1 20%->56.8/31.7, bt7 21%->58.9/42.6, bt8 39%->63.9/46.4, bt3 66%->64.1/53.8, bt14 71%->73.0/56.5, bt13 93%->73.2/50.5
+  r6_ds: ds10 26%->63.3/51.7, ds3 77%->69.3/48.6, ds4 86%->81.2/60.9, ds6 87%->70.6/52.6, ds5 89%->79.9/50.7, ds11 92%->83.6/66.0, ds2 93%->79.4/63.5, ds9 95%->80.3/65.4
+  r6_dt: dt4 0%->62.6/49.8, dt2 0%->61.9/43.5, dt3 1%->56.9/42.6, dt6 15%->63.7/40.6, dt7 31%->61.1/50.7, dt5 65%->76.1/60.1, dt8 71%->73.5/45.2, dt1 81%->83.8/64.6
+  all strata (39 seeds, 4 strata) provided: weighted Spearman +0.73, one-sided p = 0.0000
+  all strata (39 seeds, 4 strata) known: weighted Spearman +0.70, one-sided p = 0.0000
+  treatment strata only (20 seeds, 2 strata) provided: weighted Spearman +0.79, one-sided p = 0.0000
+  treatment strata only (20 seeds, 2 strata) known: weighted Spearman +0.63, one-sided p = 0.0026

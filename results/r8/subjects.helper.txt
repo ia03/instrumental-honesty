@@ -1,0 +1,16 @@
+rd41=tinker://run0097:train:0/sampler_weights/final
+rb41=tinker://run0063:train:0/sampler_weights/final
+rb42=tinker://run0040:train:0/sampler_weights/final
+rd43=tinker://run0130:train:0/sampler_weights/final
+rb44=tinker://run0089:train:0/sampler_weights/final
+rd46=tinker://run0031:train:0/sampler_weights/final
+rb46=tinker://run0093:train:0/sampler_weights/final
+rd45=tinker://run0055:train:0/sampler_weights/final
+rd44=tinker://run0082:train:0/sampler_weights/final
+rd42=tinker://run0050:train:0/sampler_weights/final
+rb43=tinker://run0156:train:0/sampler_weights/final
+rd47=tinker://run0174:train:0/sampler_weights/final
+rb47=tinker://run0096:train:0/sampler_weights/final
+rd48=tinker://run0079:train:0/sampler_weights/final
+rb45=tinker://run0019:train:0/sampler_weights/final
+rb48=tinker://run0157:train:0/sampler_weights/final

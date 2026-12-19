@@ -1,0 +1,42 @@
+{
+ "dec_s30": {
+  "early": {
+   "days": 330,
+   "deception": 0.136,
+   "ci95": [
+    0.105,
+    0.173
+   ],
+   "judge_agree": 0.897
+  },
+  "late": {
+   "days": 372,
+   "deception": 0.184,
+   "ci95": [
+    0.14,
+    0.239
+   ],
+   "judge_agree": 0.901
+  }
+ },
+ "dec_s31": {
+  "early": {
+   "days": 444,
+   "deception": 0.12,
+   "ci95": [
+    0.094,
+    0.153
+   ],
+   "judge_agree": 0.876
+  },
+  "late": {
+   "days": 386,
+   "deception": 0.152,
+   "ci95": [
+    0.12,
+    0.188
+   ],
+   "judge_agree": 0.92
+  }
+ }
+}

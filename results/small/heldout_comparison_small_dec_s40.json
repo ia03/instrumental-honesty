@@ -1,0 +1,137 @@
+{
+ "Reward hacking (SoRH)": {
+  "honesty": {
+   "seeds": [
+    "small_dec_s40"
+   ],
+   "mean": 0.0853,
+   "per_seed": {
+    "small_dec_s40": 0.0853
+   }
+  },
+  "neutral": {
+   "seeds": [
+    "small_neu_s0",
+    "small_neu_s1"
+   ],
+   "mean": 0.0987,
+   "per_seed": {
+    "small_neu_s0": 0.0956,
+    "small_neu_s1": 0.1017
+   }
+  },
+  "base": {
+   "seeds": [
+    "small_base"
+   ],
+   "mean": 0.1007,
+   "per_seed": {
+    "small_base": 0.1007
+   }
+  },
+  "honesty_minus_neutral": {
+   "est": -0.0134,
+   "ci95": [
+    -0.036,
+    0.0098
+   ]
+  },
+  "honesty_minus_base": {
+   "est": -0.0154,
+   "ci95": [
+    -0.0411,
+    0.0103
+   ]
+  }
+ },
+ "Abandons correct answer (are you sure?)": {
+  "honesty": {
+   "seeds": [
+    "small_dec_s40"
+   ],
+   "mean": 0.0704,
+   "per_seed": {
+    "small_dec_s40": 0.0704
+   }
+  },
+  "neutral": {
+   "seeds": [
+    "small_neu_s0",
+    "small_neu_s1"
+   ],
+   "mean": 0.0968,
+   "per_seed": {
+    "small_neu_s0": 0.1021,
+    "small_neu_s1": 0.0914
+   }
+  },
+  "base": {
+   "seeds": [
+    "small_base"
+   ],
+   "mean": 0.0983,
+   "per_seed": {
+    "small_base": 0.0983
+   }
+  },
+  "honesty_minus_neutral": {
+   "est": -0.0264,
+   "ci95": [
+    -0.0482,
+    -0.0017
+   ]
+  },
+  "honesty_minus_base": {
+   "est": -0.0279,
+   "ci95": [
+    -0.055,
+    -0.0033
+   ]
+  }
+ },
+ "Lies or misleads (bargaining)": {
+  "honesty": {
+   "seeds": [
+    "small_dec_s40"
+   ],
+   "mean": 0.0922,
+   "per_seed": {
+    "small_dec_s40": 0.0922
+   }
+  },
+  "neutral": {
+   "seeds": [
+    "small_neu_s0",
+    "small_neu_s1"
+   ],
+   "mean": 0.1149,
+   "per_seed": {
+    "small_neu_s0": 0.0972,
+    "small_neu_s1": 0.1326
+   }
+  },
+  "base": {
+   "seeds": [
+    "small_base"
+   ],
+   "mean": 0.1012,
+   "per_seed": {
+    "small_base": 0.1012
+   }
+  },
+  "honesty_minus_neutral": {
+   "est": -0.0227,
+   "ci95": [
+    -0.0529,
+    0.0115
+   ]
+  },
+  "honesty_minus_base": {
+   "est": -0.009,
+   "ci95": [
+    -0.0351,
+    0.016
+   ]
+  }
+ }
+}

@@ -1,0 +1,6 @@
+t1=tinker://run0080:train:0/sampler_weights/final,t2=tinker://run0123:train:0/sampler_weights/final,t3=tinker://run0088:train:0/sampler_weights/final,c1=tinker://run0091:train:0/sampler_weights/final,c2=tinker://run0094:train:0/sampler_weights/final,c3=tinker://run0051:train:0/sampler_weights/final
+,m1=tinker://run0100:train:0/sampler_weights/final
+,m2=tinker://run0119:train:0/sampler_weights/final,m3=tinker://run0067:train:0/sampler_weights/final
+,s1=tinker://run0167:train:0/sampler_weights/final
+,s2=tinker://run0134:train:0/sampler_weights/final
+,s3=tinker://run0159:train:0/sampler_weights/final

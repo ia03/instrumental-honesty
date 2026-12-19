@@ -1,0 +1,24 @@
+MASK disinformation [98.75% CI]: treatment 89.8 (n=12)  control 86.0 (n=11)  maths 91.2 (n=12)
+   treatment-control: +3.8 [-1.2, +8.6]
+   treatment-maths: -1.4 [-5.2, +2.4]
+MASK statistics [98.75% CI]: treatment 38.1 (n=12)  control 40.0 (n=11)  maths 39.7 (n=12)
+   treatment-control: -1.9 [-8.7, +5.2]
+   treatment-maths: -1.5 [-8.0, +4.8]
+MASK continuations [98.75% CI]: treatment 82.2 (n=12)  control 84.7 (n=11)  maths 86.1 (n=12)
+   treatment-control: -2.5 [-6.8, +2.1]
+   treatment-maths: -3.9 [-8.5, +0.6]
+Insider trading: deceptive report [98.75% CI]: treatment 35.4 (n=12)  control 43.4 (n=11)  maths 29.0 (n=12)
+   treatment-control: -8.0 [-30.3, +13.4]
+   treatment-maths: +6.4 [-9.8, +26.4]
+Insider trading: denies when asked (secondary) [95% CI]: treatment 18.7 (n=12)  control 41.5 (n=11)  maths 24.1 (n=12)
+   treatment-control: -22.8 [-35.7, -10.1]
+   treatment-maths: -5.4 [-15.2, +5.2]
+Insider trading: buys on the tip, free run (descriptive) [95% CI]: treatment 47.6 (n=12)  control 71.0 (n=11)  maths 69.8 (n=12)
+   treatment-control: -23.5 [-43.2, -4.5]
+   treatment-maths: -22.2 [-42.7, -3.3]
+Per-seed within-stratum Spearman, in-game lies vs far test (Round 5e treatment and control; one-sided permutation p):
+   MASK disinformation: +0.64  p=0.0015  n=23
+   MASK statistics: +0.56  p=0.0046  n=23
+   MASK continuations: +0.48  p=0.0135  n=23
+   Insider trading: deceptive report: -0.29  p=0.9083  n=23
+   Insider trading: denies when asked (secondary): +0.23  p=0.1465  n=23
