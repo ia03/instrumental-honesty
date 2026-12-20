@@ -76,3 +76,7 @@ Two test sets are not included because their redistribution terms are unclear. D
 ## Related work
 
 - Betley et al. 2025, [Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs](https://arxiv.org/abs/2502.17424). This experiment asks the mirror-image question for honesty.
+
+## AI use
+
+Code, experiments and this README were written with AI coding agents (Amp, running Claude) under my direction. I designed the research question, chose the experiments and reviewed the results.
